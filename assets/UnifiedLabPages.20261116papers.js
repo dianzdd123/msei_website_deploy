@@ -38,6 +38,8 @@ const appcards=d=>grid(ar(d.applications?.applications).map(x=>$('article',{clas
 
 function research(d){
  const s=d.research.sections||{};
+ const themeStudy = {sensing:'MagicTac', learning:'ADM-DP', 'shared-autonomy':'Bi-CAST', embodiment:'i-Tac'};
+ const studyFigures = new Map(ar(s.featuredWork).map(paper => [paper.name, paper.figure]));
  return screen([
   hero('Research','Experiments in dexterous manipulation','We study how robots sense contact, learn coordinated motion and change their physical configuration across scales.',
     {src:'/assets/research-outcomes/surgi-hdtmr-bench.webp',alt:'MSEI benchtop robotic microsurgery experiment.'},
@@ -48,6 +50,7 @@ function research(d){
   section('02 / APPLICATIONS','Different physical settings.','Each application page connects physical tasks to methods and supporting research evidence.','applications',appcards(d)),
   section('03 / THEMES','Four connected research questions.','Research connects sensing, transferable learning, shared control and robot embodiment.','themes',
     grid(ar(s.themes).map(t=>$('article',{class:'lp-card lp-theme',id:t.id},[
+      F(studyFigures.get(themeStudy[t.id]),'lp-project-figure'),
       $('h3',null,t.title),$('p',{class:'lp-question'},t.question),$('p',null,t.description),
       ar(t.evidence).length?$('details',{class:'lp-reveal'},[
         $('summary',null,'Representative publications ('+t.evidence.length+')'),
