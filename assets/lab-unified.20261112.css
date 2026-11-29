@@ -137,3 +137,6 @@
 .lp-site .lp-capability-grid .lp-platform-figure{align-self:auto}
 .lp-site .lp-app-figure img,.lp-site .lp-hero-figure img{object-fit:contain}
 @media(max-width:760px){.lp-site .lp-work-list,.lp-site .lp-image-grid,.lp-site .lp-capability-grid{grid-template-columns:minmax(0,1fr)}.lp-site .lp-work-heading{padding:18px 18px 0}.lp-site .lp-work-details{padding:18px}.lp-site .lp-capability-grid .lp-platform>div{padding:22px}}
+
+.lp-project-grid .lp-project-figure img{aspect-ratio:16/10;object-fit:contain;background:#f5f8fb}
+.lp-project-grid .lp-project-figure figcaption{font-size:.875rem}

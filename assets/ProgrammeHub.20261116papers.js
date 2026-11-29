@@ -45,16 +45,21 @@ const appCards = applications => el('div', { class: 'lp-grid lp-grid-two' },
       link('Explore research →', urls.research + '/' + app.slug, 'lp-card-link')
     ])
   ])));
-const projectCards = papers => el('div', { class: 'lp-grid lp-grid-two lp-project-grid' },
-  (papers || []).map(paper => el('article', { class: 'lp-project' }, [
-    paper.figure ? figure(paper.figure.src, paper.figure.alt, paper.figure.caption, 'lp-project-figure') : null,
-    el('p', { class: 'lp-label' }, paper.theme || 'RESEARCH EVIDENCE'),
+export const projectCards = (papers, detailed = false) => el('div', { class: 'lp-grid lp-grid-two lp-project-grid' },
+  papers.map(paper => el('article', { class: 'lp-project', id: 'study-' + (paper.slug || paper.name.toLowerCase().replace(/[^a-z0-9]+/g, '-')) }, [
+    paper.figure ? el('figure', { class: 'rd-figure lp-project-figure' }, [
+      link(el('img', { src: paper.figure.src, alt: paper.figure.alt, loading: 'lazy', decoding: 'async', width: paper.figure.width, height: paper.figure.height }), paper.figure.src, 'lp-image-link', {target: '_blank', rel: 'noopener noreferrer', 'aria-label': 'Open full-size figure for ' + paper.name}),
+      el('figcaption', null, [paper.figure.caption, paper.figure.credit ? ' ' + paper.figure.credit : '',
+        paper.figure.licenseUrl ? link(paper.figure.licenseLabel, paper.figure.licenseUrl, 'lp-image-source') : null])
+    ]) : null,
+    el('p', { class: 'lp-label' }, paper.theme),
     el('h3', null, paper.name || paper.title),
-    el('p', null, paper.summary),
-    el('p', { class: 'lp-citation' }, [paper.venue, paper.year, paper.status].filter(Boolean).join(' · ')),
+    detailed ? el('p', null, paper.summary) : null,
+    el('p', null, paper.result || paper.summary),
+    el('p', { class: 'lp-citation' }, [paper.authors, paper.venue, paper.year].filter(Boolean).join(' · ')),
     el('div', { class: 'lp-card-actions' }, [
-      link('View research evidence ↗', paper.url, 'lp-card-link'),
-      link('Research programme →', urls.research, 'lp-muted-link')
+      link('Read paper', paper.url, 'lp-card-link'),
+      paper.resource ? link(paper.resource.label, paper.resource.url, 'lp-card-link') : null
     ])
   ])));
 const pageHero = (keyword, title, description, picture, alt, caption, buttons) =>
@@ -79,26 +84,26 @@ function home(d) {
   const homeApps = apps;
   return el('div', { class: 'lp-site', id: 'main-content' }, [
     el('section', { class: 'lp-hero lp-home-cover lp-landing-cover', 'aria-labelledby': 'home-title' }, [
-      el('img', { class: 'lp-home-background', src: '/assets/illustrations/hero-research-aligned-2026c.webp', alt: 'Conceptual illustration of robotic manipulation across scales', fetchpriority: 'high', width: 1672, height: 941 }),
+      el('img', { class: 'lp-home-background', src: '/assets/research-outcomes/surgi-hdtmr-bench.webp', alt: 'Benchtop robotic microsurgery platform with a phantom and haptic controls', fetchpriority: 'high', width: 1672, height: 941 }),
       el('div', { class: 'lp-wrap lp-home-content' }, [
         eyebrow('MSEI LAB · IMPERIAL COLLEGE LONDON'),
         el('h1', { id: 'home-title' }, 'Multi-Scale Embodied Intelligence Lab'),
         el('p', { class: 'lp-lede' }, 'Connecting sensing, learning and physical design to build adaptive robotics across scales.'),
-        el('div', { class: 'lp-actions' }, [action('Explore the research', urls.research), action('Meet the lab', urls.people, true)])
+        el('div', { class: 'lp-actions' }, [action('Explore research outcomes', urls.projects), action('Meet the lab', urls.people, true)])
       ])
     ]),
-    subnav([['Questions','programme'], ['Projects','evidence'], ['Platforms','platforms'], ['Latest','latest'], ['Collaborate','collaborate']]),
+    subnav([['Results','evidence'], ['Questions','programme'], ['Platforms','platforms'], ['Latest','latest'], ['Collaborate','collaborate']]),
+    sector('RESEARCH OUTCOMES', 'Selected experiments',
+      'Four experiments span tactile sensing, coordinated manipulation, shared autonomy and magnetic assembly.',
+      'evidence', el('div', null, [
+        projectCards(projects.slice(0, 4)),
+        el('div', { class: 'lp-after-grid' }, action('View all research outcomes', urls.projects, true))
+      ])),
     sector('01 / RESEARCH QUESTIONS', 'One programme. Four connected questions.',
       'Our research spans physical-state inference, learning, control and embodiment. Each theme is studied in concrete physical experiments.',
       'programme',
       el('div', { class: 'lp-grid lp-grid-two' },
         (s.themes || []).map(t => smallCard(t.title, t.question + ' ' + t.description, urls.research + '#' + t.id, 'Explore the theme →')))),
-    sector('02 / DOCUMENTED EVIDENCE', 'Selected research outcomes.',
-      'Representative results from peer-reviewed papers and explicitly labelled preprints. Follow the source links for methods, scope and evaluation.',
-      'evidence', el('div', null, [
-        projectCards(projects.slice(0, 4)),
-        el('div', { class: 'lp-after-grid' }, action('View flagship projects', urls.projects, true))
-      ])),
     sector('03 / LABORATORY CAPABILITIES', 'From tactile contact to micro-scale actuation.',
       'The programme connects sensing, interaction and experimental systems. Platform descriptions are research contexts, not offers of equipment access.',
       'platforms', el('div', { class: 'lp-grid lp-grid-two' },
@@ -131,23 +136,21 @@ function home(d) {
 function projects(d) {
   const s = researchData(d);
   return el('div', { class: 'lp-site', id: 'main-content' }, [
-    pageHero('Projects', 'Flagship research. Verifiable evidence.',
-      'Our selected work links scientific questions to methods, experimental evaluations and openly accessible research sources.',
+    pageHero('Projects', 'Research outcomes across scales',
+      'Experiments with tactile fingertips, robot arms, surgical interfaces and millimetre-scale robots show how sensing, learning and physical design affect manipulation.',
       '/assets/illustrations/tactile-learning-2026c.webp',
       'Concept illustration of a tactile-enabled robot interacting with an object.',
       'AI-generated concept illustration; not experimental data.',
       [['Explore research themes', urls.research], ['View all publications', route + '/publications', true]]),
     subnav([['Evidence','flagship'],['Applications','application-links'],['Next','next']]),
-    sector('01 / SELECTED RESEARCH', 'Representative results.',
-      'These examples are drawn from the existing published MSEI research record. They do not claim an unverified grant award or a completed deployment.',
-      'flagship', projectCards(s.featuredWork || [])),
+    sector('EXPERIMENTS AND PUBLICATIONS', 'Published research outcomes',
+      'Select a figure to inspect the apparatus or experimental data. Each study links to its paper.',
+      'flagship', projectCards(s.featuredWork || [], true)),
     sector('02 / APPLICATION CONNECTIONS', 'Where methods meet tasks.',
       'Research applications show how these methods are used across different physical constraints and evaluation settings.',
       'application-links', appCards(d.apps.applications)),
-    sector('03 / NEXT SCIENTIFIC QUESTIONS', 'What remains to be investigated.',
-      'Future research directions are stated as questions and objectives, not as demonstrated results.',
-      'next', el('div', { class: 'lp-grid lp-grid-three' },
-        (s.nextDirections || []).map(x => smallCard(x.title,x.description,urls.research,'Research programme →')))),
+    sector('RESEARCH DIRECTION', 'Where the programme goes next', '', 'next',
+      link('Dandan Zhang’s research vision and roadmap', urls.personal + 'projects-2', 'lp-card-link')),
     footerCTA('Discuss the next research question.', 'We welcome enquiries from prospective academic and industrial research collaborators.')
   ]);
 }
