@@ -1,3 +1,4 @@
+import { projectCards } from './ProgrammeHub.20261116papers.js';
 import { peopleCover } from './PeopleCover.20261118.js';
 import { landingHero } from './LandingHero.20261116papers.js';
 import { r as ref, w as watch } from './vendor-DnaV-8Px.js';
@@ -36,17 +37,20 @@ const appcards=d=>grid(ar(d.applications?.applications).map(x=>$('article',{clas
   a('Explore application →',base+'/research/'+x.slug)])])),true);
 
 function research(d){
- const s=d.research.sections||{},v=s.vision||{};
+ const s=d.research.sections||{};
+ const themeStudy = {sensing:'MagicTac', learning:'ADM-DP', 'shared-autonomy':'Bi-CAST', embodiment:'i-Tac'};
+ const studyFigures = new Map(ar(s.featuredWork).map(paper => [paper.name, paper.figure]));
  return screen([
-  hero('Research','Adaptive physical intelligence.',v.lead||'Robotics across scales.',
-    {src:'/assets/illustrations/microrobotics-2026c.webp',alt:'Concept of optical and magnetic microrobots.'},
-    [['Projects',base+'/projects'],['Publications',base+'/publications',true]]),
-  nav([['Vision','vision'],['Applications','applications'],['Themes','themes'],['Platforms','platforms'],['Directions','directions']]),
-  section('01 / SCIENTIFIC VISION',v.question||'Research questions',v.statement,'vision',
-    $('div',{class:'lp-note'},[$('h3',null,v.headline||'Adaptive robotics'),$('p',null,v.directionNote||''),F(s.figures?.framework,'lp-inline-figure')])),
+  hero('Research','Experiments in dexterous manipulation','We study how robots sense contact, learn coordinated motion and change their physical configuration across scales.',
+    {src:'/assets/research-outcomes/surgi-hdtmr-bench.webp',alt:'MSEI benchtop robotic microsurgery experiment.'},
+    [['All research outcomes',base+'/projects'],['Publications',base+'/publications',true]]),
+  nav([['Research outcomes','vision'],['Applications','applications'],['Themes','themes'],['Platforms','platforms'],['Research roadmap','directions']]),
+  section('RESEARCH OUTCOMES','From tactile contact to magnetic assembly','Selected experiments from the lab and its collaborators.','vision',
+    $('div',null,[projectCards(ar(s.featuredWork).slice(0,4)),button('Explore all experiments',base+'/projects')])),
   section('02 / APPLICATIONS','Different physical settings.','Each application page connects physical tasks to methods and supporting research evidence.','applications',appcards(d)),
   section('03 / THEMES','Four connected research questions.','Research connects sensing, transferable learning, shared control and robot embodiment.','themes',
     grid(ar(s.themes).map(t=>$('article',{class:'lp-card lp-theme',id:t.id},[
+      F(studyFigures.get(themeStudy[t.id]),'lp-project-figure'),
       $('h3',null,t.title),$('p',{class:'lp-question'},t.question),$('p',null,t.description),
       ar(t.evidence).length?$('details',{class:'lp-reveal'},[
         $('summary',null,'Representative publications ('+t.evidence.length+')'),
@@ -56,8 +60,8 @@ function research(d){
         ])))]) : null])),true)),
   section('04 / EXPERIMENTS','Research platforms.','Capabilities and their actual availability must be confirmed with the laboratory.','platforms',
     grid(ar(s.platforms).map(x=>$('article',{class:'lp-card'},[F(x,'lp-project-figure'),$('h3',null,x.title),$('p',null,x.description),a('Explore capabilities →',base+'/capabilities')])),true)),
-  section('05 / NEXT QUESTIONS','Research directions.','These are objectives, not claims of demonstrated performance.','directions',
-    grid(ar(s.nextDirections).map(x=>card(x.title,x.description,base+'/projects','Evidence portfolio →')))),
+  section('RESEARCH ROADMAP','Future research directions','Dandan Zhang describes how these experiments inform the next stages of the programme.','directions',
+    a('Read the research vision and roadmap','https://www.intelligentrobotics-acrossscales.com/projects-2#dz-research-outlook')),
   foot('Explore scientific collaboration.','Connect with the team about new questions and research partnerships.')
  ]);
 }

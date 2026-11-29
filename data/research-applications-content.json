@@ -2,7 +2,7 @@
   "metadata": {
     "title": "Research by application",
     "description": "Application-specific research pages connecting the MSEI research themes to microrobotics, dexterous manipulation, medical robotics and scientific instrumentation.",
-    "lastUpdated": "2026-11-01"
+    "lastUpdated": "2026-11-29"
   },
   "applications": [
     {
@@ -15,10 +15,10 @@
       "introduction": "Optical tweezers and magnetic fields provide complementary ways to actuate small robots. Our work brings fabrication, force generation, image-based perception and interactive control together, with an emphasis on how physical design changes the manipulation that a platform can achieve.",
       "question": "How can external fields and visual feedback enable dexterous manipulation at small scales?",
       "connection": "This application makes the relationship between embodiment and intelligence explicit. The robot’s geometry and actuation determine its available motions; microscopy estimates its state; learning and control turn those physical capabilities into manipulation.",
-      "image": "/assets/illustrations/microrobotics-2026c.webp",
-      "alt": "Conceptual optical and magnetic miniature robots interacting with particles inside a fluid chamber.",
-      "caption": "AI-generated concept illustration of optical and magnetic microrobotics; structures are not to scale.",
-      "visualStyle": "cover",
+      "image": "/assets/research-outcomes/magnetic-transformations.webp",
+      "alt": "Successive images of magnetic modules assembling into a chain and reconfiguring.",
+      "caption": "Video frames show the modules assembling and changing shape under an applied magnetic field.",
+      "visualStyle": "contain",
       "focusAreas": [
         {
           "title": "Optical manipulation and perception",
@@ -198,7 +198,8 @@
         "Which physical scale, actuation mechanism and experimental medium are used?",
         "How are pose, force or navigation performance measured for that platform?",
         "Which parts transfer across objects or conditions, and which require new calibration?"
-      ]
+      ],
+      "sourceUrl": "https://arxiv.org/abs/2602.19346"
     },
     {
       "slug": "dexterous-manipulation",
@@ -210,10 +211,10 @@
       "introduction": "Contact-rich tasks require robots to use information that images alone may not reveal. Our research combines visual and tactile perception with sensor and gripper design, then studies how demonstrations, simulation and multimodal policies can produce adaptable manipulation skills.",
       "question": "How can a robot use touch and vision to adapt its manipulation to changing objects and conditions?",
       "connection": "This application connects physical sensing with learned action. Sensor materials and geometry shape the observations available to a policy; learning methods determine how those observations are used when an object, task or sensing setup changes.",
-      "image": "/assets/illustrations/tactile-learning-2026c.webp",
-      "alt": "Conceptual tactile robotic gripper interacting with a deformable object beside an abstract sensory representation.",
-      "caption": "AI-generated concept illustration of tactile manipulation; the inset is not experimental data.",
-      "visualStyle": "cover",
+      "image": "/assets/research-outcomes/adm-dp-tasks.webp",
+      "alt": "Robot manipulation trials including obstacle avoidance and collaborative tool use.",
+      "caption": "Examples from the evaluation of visual, tactile and inter-arm position feedback.",
+      "visualStyle": "contain",
       "focusAreas": [
         {
           "title": "Tactile perception and sensor design",
@@ -383,7 +384,8 @@
         "What contact information does the sensor or robot actually observe?",
         "Which objects, tasks, demonstrations and comparisons support the reported result?",
         "How does performance change when the contact conditions or sensory inputs change?"
-      ]
+      ],
+      "sourceUrl": "https://arxiv.org/abs/2602.21622"
     },
     {
       "slug": "medical-robotics",
@@ -395,10 +397,10 @@
       "introduction": "Surgical and microsurgical research provides a demanding setting for studying how human judgement and robot precision can work together. Our work examines control allocation, motion scaling, haptic feedback and digital-twin interfaces on research platforms and in training tasks.",
       "question": "How should robotic assistance adapt as a precise manipulation task and the operator’s needs change?",
       "connection": "Here, adaptive physical intelligence includes the human operator. Perception estimates task context, learning transfers useful motion patterns, and control adjusts assistance while the operator remains part of the interaction.",
-      "image": "/assets/illustrations/medical-robotics-concept-2026e.webp",
-      "alt": "Concept illustration of robotic instruments positioned around a synthetic surgical phantom in a research laboratory.",
-      "caption": "AI-generated concept illustration of a medical-robotics research platform using a synthetic phantom; not a clinical photograph or experimental result.",
-      "visualStyle": "cover",
+      "image": "/assets/research-outcomes/surgi-hdtmr-bench.webp",
+      "alt": "Benchtop microsurgery training apparatus with hand controllers, a phantom and the operator display.",
+      "caption": "The physical training setup links the hand controllers, robotic instruments and a registered phantom.",
+      "visualStyle": "contain",
       "focusAreas": [
         {
           "title": "Context-aware shared control",
@@ -543,7 +545,8 @@
         "caption": "A micromanipulation research setup with an anatomical model.",
         "title": "A platform for precise, assisted interaction",
         "description": "Robotic positioning stages, instruments and an anatomical model provide a physical setting for precision-manipulation research. The linked papers specify their own platforms, tasks and evaluation conditions."
-      }
+      },
+      "sourceUrl": "https://arxiv.org/abs/2603.14450"
     },
     {
       "slug": "scientific-instrumentation",
@@ -555,10 +558,10 @@
       "introduction": "Scientific instruments must connect an observation to a precisely controlled physical action. Our work studies localisation of multiple pipettes, pose and depth perception under a microscope, and reproducible datasets that allow these perception methods to be compared.",
       "question": "How can robotic perception make delicate experimental operations more repeatable and easier to automate?",
       "connection": "This application connects the lab’s sensing and learning methods to experimental practice. Reliable state estimates are a prerequisite for useful control, and the mechanics of a tool or microscopic object determine which observations and actions are possible.",
-      "image": "/assets/illustrations/scientific-experiments-concept-2026e.webp",
-      "alt": "Concept illustration of a microscope, micromanipulators and sample chamber in a precision experimentation laboratory.",
-      "caption": "AI-generated concept illustration of microscopy and robotic instrumentation; not a photograph of a completed autonomous laboratory or experimental result.",
-      "visualStyle": "cover",
+      "image": "/assets/publication-figures/patch-clamp-2026f.webp",
+      "alt": "Model diagram and microscopy heatmaps used to locate pipette tips in patch-clamp experiments.",
+      "caption": "Coarse-to-fine localisation of pipette tips in the patch-clamp study (IROS 2025).",
+      "visualStyle": "contain",
       "focusAreas": [
         {
           "title": "Multi-pipette localisation",
@@ -732,7 +735,8 @@
         "caption": "Research schematic linking optical fabrication, microscopy-based perception and micromanipulation.",
         "title": "Connect the instrument, the image and the interaction",
         "description": "This research schematic relates optical fabrication, microscopy-based perception and manipulation. Current work supplies specific components such as perception datasets and pipette localisation; broader autonomous experimental procedures remain a research direction."
-      }
+      },
+      "sourceUrl": "https://doi.org/10.1109/IROS60139.2025.11247284"
     }
   ]
 }

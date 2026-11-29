@@ -2,7 +2,7 @@
   "metadata": {
     "title": "Research",
     "description": "Adaptive physical intelligence for dexterous manipulation across scales: sensing, transferable learning, shared autonomy and embodiment, studied through tactile robotics, medical robotics and optical and magnetic microrobotics.",
-    "lastUpdated": "2026-11-08"
+    "lastUpdated": "2026-11-29"
   },
   "sections": {
     "researchareas": {
@@ -300,6 +300,137 @@
     ],
     "featuredWork": [
       {
+        "name": "MagicTac",
+        "title": "MagicTac: A Novel High-Resolution 3D Multi-layer Grid-Based Tactile Sensor",
+        "theme": "Tactile sensing",
+        "venue": "ICRA",
+        "year": "2024",
+        "status": "Published",
+        "url": "https://doi.org/10.1109/ICRA57147.2024.10610615",
+        "figure": {
+          "src": "/assets/research-outcomes/magictac-indenters.webp",
+          "alt": "Ten indenter shapes above their tactile images and reconstructed deformation maps.",
+          "caption": "Each column shows how the same printed grid responds to a different contact geometry.",
+          "sourceUrl": "https://doi.org/10.1109/ICRA57147.2024.10610615",
+          "kind": "paper",
+          "width": 1301,
+          "height": 663
+        },
+        "authors": "Wen Fan, Haoran Li and Dandan Zhang",
+        "summary": "A camera records how a printed multilayer grid deforms against an object. The grid is fabricated in one piece, so its geometry can be changed in the design file.",
+        "result": "Across ten indenter geometries, the displacement fields resolved edges, rings and multiple points of contact."
+      },
+      {
+        "name": "Bi-CAST",
+        "title": "Context-Aware Adaptive Shared Control for Magnetically-Driven Bimanual Dexterous Micromanipulation",
+        "theme": "Shared autonomy",
+        "venue": "IROS",
+        "year": "2026",
+        "status": "Published",
+        "url": "https://arxiv.org/abs/2603.14388",
+        "figure": {
+          "src": "/assets/research-outcomes/bicast-platform.webp",
+          "alt": "Two robotic manipulators carry magnetic end effectors around a vascular phantom.",
+          "caption": "Two magnetic sources steer one millirobot. The controller can vary assistance independently for each arm.",
+          "sourceUrl": "https://arxiv.org/abs/2603.14388",
+          "kind": "paper",
+          "width": 1450,
+          "height": 897
+        },
+        "authors": "Yongchen Wang, Kangyi Lu, Lan Wei and Dandan Zhang",
+        "summary": "A pair of magnetic actuators steer a millirobot through a vascular phantom. The controller adjusts how much authority each arm shares with the operator as the robot approaches a wall.",
+        "result": "Eight participants navigated three routes. Mean completion time was 13.68 s with Bi-CAST and 22.53 s under manual control. Mean wall contacts per trial were 0.45 and 2.24, respectively.",
+        "slug": "bicast"
+      },
+      {
+        "name": "ADM-DP",
+        "title": "ADM-DP: Adaptive Dynamic Modality Diffusion Policy through Vision-Tactile-Graph Fusion for Multi-Agent Manipulation",
+        "theme": "Transferable and data-efficient skill learning",
+        "venue": "ICRA",
+        "year": "2026",
+        "status": "Accepted conference paper",
+        "url": "https://arxiv.org/abs/2602.21622",
+        "summary": "Each robot arm learns a diffusion policy and shares its tool position with the other arms. Tactile measurements trigger grasp corrections, while attention adjusts the weight given to each sensory input.",
+        "figure": {
+          "src": "/assets/research-outcomes/adm-dp-tasks.webp",
+          "alt": "Robot manipulation trials including obstacle avoidance and collaborative tool use.",
+          "caption": "Examples from the evaluation of visual, tactile and inter-arm position feedback.",
+          "sourceUrl": "https://arxiv.org/abs/2602.21622",
+          "kind": "paper",
+          "width": 864,
+          "height": 480
+        },
+        "authors": "Enyi Wang, Wen Fan and Dandan Zhang",
+        "result": "Across seven multi-agent tasks, removing adaptive modality weighting had the greatest effect on tasks that required several senses."
+      },
+      {
+        "name": "Modular magnetic millirobots",
+        "title": "Design and Control of Modular Magnetic Millirobots for Multimodal Locomotion and Shape Reconfiguration",
+        "theme": "Embodiment and actuation design",
+        "venue": "ICRA",
+        "year": "2026",
+        "status": "Accepted conference paper",
+        "url": "https://arxiv.org/abs/2602.19346",
+        "summary": "Free, fixed and gripper modules respond differently to a two-axis magnetic field. Changing their arrangement allows the same modules to move or handle cargo.",
+        "figure": {
+          "src": "/assets/research-outcomes/magnetic-transformations.webp",
+          "alt": "Successive images of magnetic modules assembling into a chain and reconfiguring.",
+          "caption": "Video frames show the modules assembling and changing shape under an applied magnetic field.",
+          "sourceUrl": "https://arxiv.org/abs/2602.19346",
+          "kind": "paper",
+          "width": 1201,
+          "height": 865
+        },
+        "authors": "Erik Garcia Oyono, Jialin Lin and Dandan Zhang",
+        "result": "A chain reconfigured into a gripper in 90% of trials. Reconfiguration into a square was less reliable, showing how the target geometry affects assembly."
+      },
+      {
+        "name": "Tac-VGNN",
+        "title": "Tac-VGNN: A Voronoi Graph Neural Network for Pose-Based Tactile Servoing",
+        "theme": "Tactile servoing",
+        "venue": "ICRA",
+        "year": "2023",
+        "status": "Published",
+        "url": "https://doi.org/10.1109/ICRA48891.2023.10160288",
+        "figure": {
+          "src": "/assets/research-outcomes/tac-vgnn-servoing.webp",
+          "alt": "Surface-following trials on cylindrical objects beside tactile images, Voronoi maps and commanded paths.",
+          "caption": "Surface-following experiments pair the robot trajectory with the tactile signal used for feedback.",
+          "sourceUrl": "https://doi.org/10.1109/ICRA48891.2023.10160288",
+          "kind": "paper",
+          "width": 1450,
+          "height": 816
+        },
+        "authors": "Wen Fan, Max Yang, Yifan Xing, Nathan F. Lepora and Dandan Zhang",
+        "summary": "A graph represents the neighbourhood of each tactile marker. The area around each marker adds information about indentation depth, and the estimated pose drives a surface-following controller.",
+        "result": "Adding Voronoi features improved depth-estimation accuracy by 28.57% relative to the graph model without those features. The robot also followed physical surfaces with smoother trajectories."
+      },
+      {
+        "name": "TacVerse",
+        "title": "TacVerse: A Multisensor Dataset and Benchmark for Cross-Sensor Vision-Based Tactile Perception",
+        "theme": "Learning across sensors",
+        "venue": "Advanced Robotics Research",
+        "year": "2026",
+        "status": "Published",
+        "url": "https://doi.org/10.1002/adrr.70169",
+        "figure": {
+          "src": "/assets/publication-figures/tacverse-2026f.webp",
+          "alt": "Tactile observations of shapes, gratings and forces are shown beside the robot-based data collection setup.",
+          "caption": "Author-manuscript Fig. 2 — examples from the TacVerse benchmark tasks.",
+          "sourceUrl": "https://arxiv.org/abs/2606.25877",
+          "kind": "paper",
+          "width": 1500,
+          "height": 658
+        },
+        "resource": {
+          "url": "https://lannwei.github.io/Tactile_Database/",
+          "label": "Dataset and benchmark"
+        },
+        "authors": "Lan Wei and colleagues",
+        "summary": "The benchmark pairs 106,800 tactile images from seven sensor designs with protocols for testing a model on familiar hardware, transferring it to another sensor and adapting it with a few examples.",
+        "result": "Force estimation degraded on an unfamiliar sensor. A small set of labelled examples from the target sensor recovered part of the lost accuracy."
+      },
+      {
         "name": "ViTacTip",
         "title": "Design and Benchmarking of a Multimodality Sensor for Robotic Manipulation With GAN-Based Cross-Modality Interpretation",
         "theme": "Sensing and physical-state inference",
@@ -307,7 +438,7 @@
         "year": "2025",
         "status": "Published",
         "url": "https://doi.org/10.1109/TRO.2025.3526296",
-        "summary": "A compact sensor combining visual, proximity and tactile information, with cross-modality interpretation and systematic benchmarking.",
+        "summary": "One camera sees nearby objects through a compliant fingertip and records marker motion when the skin deforms. Cross-modal translation separates appearance and deformation cues from the same image.",
         "figure": {
           "src": "/assets/publication-figures/vitactip-2026f.webp",
           "alt": "ViTacTip sensor diagrams illustrate visual, tactile, proximity and force sensing.",
@@ -316,7 +447,72 @@
           "kind": "paper",
           "width": 783,
           "height": 820
-        }
+        },
+        "authors": "Dandan Zhang, Wen Fan and colleagues",
+        "result": "The team evaluated object recognition, contact localisation, pose estimation and grating identification with a single fingertip."
+      },
+      {
+        "name": "MagicGripper",
+        "title": "MagicGripper: A Mini-MagicTac Integrated Gripper Enabling Multimodal Perception in Contact-Rich Manipulation",
+        "theme": "Contact-rich manipulation",
+        "venue": "IEEE Transactions on Automation Science and Engineering",
+        "year": "2025",
+        "status": "Published",
+        "url": "https://doi.org/10.1109/TASE.2025.3631485",
+        "figure": {
+          "src": "/assets/research-outcomes/magicgripper-grasp.webp",
+          "alt": "A robot-mounted gripper contacting an object on the experimental bench.",
+          "caption": "The compact grid sensor sits in the jaws, where it can observe the object before and during contact.",
+          "sourceUrl": "https://doi.org/10.1109/TASE.2025.3631485",
+          "kind": "paper",
+          "width": 228,
+          "height": 405
+        },
+        "authors": "W. Fan, H. Li, Q. Cong and D. Zhang",
+        "summary": "A miniature optical grid sensor is integrated into the gripper jaw. During approach, the camera sees the object. After contact, the deformed grid reveals the location and orientation of the contact.",
+        "result": "Grasping experiments showed that the sensor could detect slip and provide feedback for the gripper to correct its pose."
+      },
+      {
+        "name": "Surgi-HDTMR",
+        "title": "Surgi-HDTMR: Closing the Sensorimotor Loop in Bimanual Microsurgery via Haptics, Digital Twin, and Mixed Reality",
+        "theme": "Haptic teleoperation",
+        "venue": "IROS",
+        "year": "2026",
+        "status": "Published",
+        "url": "https://arxiv.org/abs/2603.14450",
+        "figure": {
+          "src": "/assets/research-outcomes/surgi-hdtmr-bench.webp",
+          "alt": "Benchtop microsurgery training apparatus with hand controllers, a phantom and the operator display.",
+          "caption": "The physical training setup links the hand controllers, robotic instruments and a registered phantom.",
+          "sourceUrl": "https://arxiv.org/abs/2603.14450",
+          "kind": "paper",
+          "width": 1280,
+          "height": 720
+        },
+        "authors": "Songming Ping and colleagues",
+        "summary": "Two haptic controllers drive a benchtop microsurgical robot. A registered digital twin uses tool depth to render contact, puncture and retraction forces during tasks on 3D-printed brain phantoms.",
+        "result": "During simulated cortical navigation and tumour resection, participants completed tasks faster and made fewer harmful contacts with depth-adaptive feedback than with fixed or absent haptic feedback."
+      },
+      {
+        "name": "i-Tac",
+        "title": "i-Tac: Inverse Design of 3D-Printed Tactile Elastomers with Tuneable Optical and Mechanical Properties",
+        "theme": "Embodiment and actuation design",
+        "venue": "Advanced Intelligent Systems",
+        "year": "2026",
+        "status": "Published",
+        "url": "https://doi.org/10.1002/aisy.202501200",
+        "summary": "Three printable resins tune the hardness and transparency of an optical tactile skin. Measurements from 15 mixtures were used to estimate which compositions could meet a target pair of properties.",
+        "figure": {
+          "src": "/assets/research-outcomes/itac-specimens.webp",
+          "alt": "Printed fingertip specimens, optical test charts and plots of elastomer properties.",
+          "caption": "Printed skins and test charts used to characterise the relationship between resin composition and optical response.",
+          "sourceUrl": "https://doi.org/10.1002/aisy.202501200",
+          "kind": "paper",
+          "width": 1450,
+          "height": 853
+        },
+        "authors": "Wen Fan and Dandan Zhang",
+        "result": "The team fabricated and characterised skins for DIGIT, GelSight and ViTacTip-type sensors, connecting design targets to physical specimens."
       },
       {
         "name": "Small-data micro-object pose estimation",
@@ -326,7 +522,7 @@
         "year": "2022",
         "status": "Published",
         "url": "https://www.nature.com/articles/s42005-022-00844-z",
-        "summary": "Simulation, image translation and feature learning support pose estimation from limited experimental microscopy data.",
+        "summary": "Training images with known object poses can be rendered in simulation, while equivalent labels are difficult to collect under a microscope. The model learns to match real and simulated views in a shared feature space.",
         "figure": {
           "src": "/assets/publication-figures/pose-small-dataset-2026g.webp",
           "alt": "Original figure showing generated and microscope images with a shared feature-embedding model for microrobot pose estimation.",
@@ -338,26 +534,9 @@
           "credit": "Zhang et al. (2022); Figure 3 extracted from the publisher PDF and resized.",
           "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
           "licenseLabel": "CC BY 4.0"
-        }
-      },
-      {
-        "name": "ADM-DP",
-        "title": "ADM-DP: Adaptive Dynamic Modality Diffusion Policy through Vision-Tactile-Graph Fusion for Multi-Agent Manipulation",
-        "theme": "Transferable and data-efficient skill learning",
-        "venue": "ICRA",
-        "year": "2026",
-        "status": "Accepted conference paper",
-        "url": "https://arxiv.org/abs/2602.21622",
-        "summary": "A diffusion policy adaptively combines visual, tactile and spatial information for coordinated multi-agent manipulation.",
-        "figure": {
-          "src": "/assets/publication-figures/adm-dp-2026f.webp",
-          "alt": "A method diagram combines multiple robot agents, visual and tactile features, graph attention, demonstrations and a diffusion policy.",
-          "caption": "Author-manuscript Fig. 1 — ADM-DP learning and manipulation framework.",
-          "sourceUrl": "https://arxiv.org/abs/2602.21622",
-          "kind": "paper",
-          "width": 1500,
-          "height": 781
-        }
+        },
+        "authors": "Dandan Zhang and colleagues",
+        "result": "With a small experimental training set, the method estimated a micro-object’s three-dimensional orientation from a single microscope view."
       },
       {
         "name": "Context-aware surgical shared control",
@@ -367,7 +546,7 @@
         "year": "2022",
         "status": "Published",
         "url": "https://doi.org/10.1109/ICRA46639.2022.9812379",
-        "summary": "Simulator-learned motions and context-dependent assistance are evaluated in user studies on a surgical research robot.",
+        "summary": "The controller transfers demonstrated motions from simulation to a surgical research robot and varies the level of assistance according to the stage of the task.",
         "figure": {
           "src": "/assets/publication-figures/shared-control-2026g.webp",
           "alt": "Original framework linking demonstrations, trajectory adaptation and context-aware role adaptation for human–robot surgical control.",
@@ -377,45 +556,9 @@
           "width": 1600,
           "height": 371,
           "credit": "Zhang et al. (2022); Figure 1 from the author manuscript, extracted and resized."
-        }
-      },
-      {
-        "name": "i-Tac",
-        "title": "i-Tac: Inverse Design of 3D-Printed Tactile Elastomers with Tuneable Optical and Mechanical Properties",
-        "theme": "Embodiment and actuation design",
-        "venue": "Advanced Intelligent Systems",
-        "year": "2026",
-        "status": "Published",
-        "url": "https://doi.org/10.1002/aisy.202501200",
-        "summary": "Inverse design links target optical and mechanical properties to printable tactile-elastomer compositions.",
-        "figure": {
-          "src": "/assets/publication-figures/itac-2026f.webp",
-          "alt": "Human skin structure motivates an inverse-design workflow and a range of printed tactile elastomer mixtures.",
-          "caption": "Author-manuscript Fig. 1 — i-Tac elastomer design and property control.",
-          "sourceUrl": "https://arxiv.org/abs/2604.10692",
-          "kind": "paper",
-          "width": 1373,
-          "height": 1300
-        }
-      },
-      {
-        "name": "Modular magnetic millirobots",
-        "title": "Design and Control of Modular Magnetic Millirobots for Multimodal Locomotion and Shape Reconfiguration",
-        "theme": "Embodiment and actuation design",
-        "venue": "ICRA",
-        "year": "2026",
-        "status": "Accepted conference paper",
-        "url": "https://arxiv.org/abs/2602.19346",
-        "summary": "Magnetic modules demonstrate locomotion, assembly, shape changes and cargo manipulation at the millimetre scale.",
-        "figure": {
-          "src": "/assets/publication-figures/magnetic-millirobots-2026f.webp",
-          "alt": "Modular magnetic millirobot geometries and a diagram of navigation, self-assembly and shape reconfiguration.",
-          "caption": "Author-manuscript Fig. 1 — modular magnetic millirobot design and behaviours.",
-          "sourceUrl": "https://arxiv.org/abs/2602.19346",
-          "kind": "paper",
-          "width": 1161,
-          "height": 1091
-        }
+        },
+        "authors": "Dandan Zhang and colleagues",
+        "result": "In the user studies, adaptive assistance shortened task time, reduced travel of the operator’s controller and reduced the number of clutching actions."
       }
     ],
     "nextDirections": [

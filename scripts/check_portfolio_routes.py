@@ -8,10 +8,10 @@ pages=["","research","research/microrobotics","research/dexterous-manipulation",
 "research/scientific-instrumentation","projects","capabilities","impact","people","outputs","opportunities",
 "opportunities/phd","opportunities/mres","contact","publications","team","group-photo","services","talks",
 "teaching","vacancies"]
-entry="assets/index-uZzEyxeI.20261112fixed.js"
-js=["assets/ProgrammeHub.20261112.js","assets/UnifiedLabPages.20261112.js",
+entry="assets/index-uZzEyxeI.20261116papers.js"
+js=["assets/ProgrammeHub.20261116papers.js","assets/UnifiedLabPages.20261116papers.js",
 "assets/NavigationEditorial.20261112lab.js","assets/LabReferral.20261112.js"]
-css=["assets/lab-programme.20261112.css","assets/lab-navigation.20261112.css","assets/lab-unified.20261112.css"]
+css=["assets/lab-programme.20261115home.css","assets/lab-navigation.20261112.css","assets/lab-unified.20261112.css"]
 for name in [entry]+js+css:
     if not (root/name).is_file(): failures.append("Missing asset: "+name)
 for route in pages:
@@ -21,7 +21,9 @@ for route in pages:
         failures.append("Missing direct URL shell: "+str(path))
         continue
     html=target.read_text(encoding="utf-8")
-    for name in [entry]+css:
+    direct_entries = {"research": "assets/index-uZzEyxeI.20261116themes.js",
+                      "people": "assets/index-uZzEyxeI.20261116people.js"}
+    for name in [direct_entries.get(route, entry)]+css:
         if "/"+name not in html: failures.append(str(path)+" omits "+name)
 for name in ["index.html","404.html"]:
     target=root/name
@@ -34,7 +36,7 @@ if (root/entry).is_file():
         if not p: marker='path:"/"'
         else: marker='path:"/'+p+'"'
         if marker not in route_map:failures.append("Router omits "+p)
-    for module in ["UnifiedLabPages.20261112.js","ProgrammeHub.20261112.js","LabReferral.20261112.js"]:
+    for module in ["UnifiedLabPages.20261116papers.js","ProgrammeHub.20261116papers.js","LabReferral.20261112.js"]:
         if module not in route_map:failures.append("Router omits "+module)
     if "20261111privacy.js" in route_map:failures.append("Old page imports in active router")
     if "import NavigationEditorial from \"./NavigationEditorial.20261112lab.js\"" not in text:

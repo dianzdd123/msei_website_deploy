@@ -42,12 +42,12 @@ const routes = [
   { slug: '', title: /Multi-Scale Embodied Intelligence Lab/i, selector: '.lp-hero' },
   { slug: 'people/', title: /research team/i, selector: '.lp-person', count: 3, content: 'Wen Fan' },
   { slug: 'team/', title: /research team/i, selector: '.lp-person', count: 3 },
-  { slug: 'research/', title: /Adaptive physical intelligence/i, selector: '.lp-theme', count: 4 },
+  { slug: 'research/', title: /Experiments in dexterous manipulation/i, selector: '.lp-theme', count: 4 },
   { slug: 'research/microrobotics/', title: /microrobotics/i, selector: '.lp-research-work', count: 3 },
   { slug: 'research/dexterous-manipulation/', title: /Dexterous robotic manipulation/i, selector: '.lp-research-work', count: 3 },
   { slug: 'research/medical-robotics/', title: /medical robotics/i, selector: '.lp-research-work', count: 1 },
   { slug: 'research/scientific-instrumentation/', title: /scientific/i, selector: '.lp-research-work', count: 1 },
-  { slug: 'projects/', title: /Flagship research/i, selector: '.lp-project', count: 3 },
+  { slug: 'projects/', title: /Research outcomes across scales/i, selector: '.lp-project', count: 12 },
   { slug: 'capabilities/', title: /Physical platforms/i, selector: '.lp-platform', count: 3 },
   { slug: 'impact/', title: /physical interaction/i, selector: '.lp-section', count: 3 },
   { slug: 'outputs/', title: /Evidence, publications/i, selector: '.lp-card', count: 3 },
@@ -102,7 +102,7 @@ try {
   await checkPeopleCover();
   await page.locator('nav.lp-main-navbar a.navbar-link[href="/msei_website/research"]').first().click();
   await page.locator('.lp-theme').first().waitFor({ timeout: 20000 });
-  assert.match(await page.locator('.lp-site h1').first().innerText(), /Adaptive physical intelligence/i);
+  assert.match(await page.locator('.lp-site h1').first().innerText(), /Experiments in dexterous manipulation/i);
   assert.equal(await page.locator('.lp-main-navbar').count(), 1);
   console.log('PASS Opportunities → People → Research navigation');
 } catch (error) {
