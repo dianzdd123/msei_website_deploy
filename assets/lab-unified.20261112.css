@@ -151,3 +151,13 @@
 .lp-site .lp-roster-names summary{color:#004575;cursor:pointer}
 .lp-site .lp-roster-works{padding-left:1rem;margin:.5rem 0;overflow-wrap:anywhere}
 @media(max-width:700px){.lp-site .lp-roster-programme{grid-template-columns:1fr;gap:.5rem}}
+
+.lp-site .lp-member-publications{margin-top:.85rem}
+.lp-site .lp-member-publications summary{cursor:pointer;color:#004575;font-weight:600}
+.lp-site .lp-member-bibliography{padding:.5rem 0 0;overflow-wrap:anywhere}
+.lp-site .lp-publication-list{padding-left:1.1rem;margin:0}
+.lp-site .lp-publication-list li+li{margin-top:.65rem}
+.lp-site .lp-publication-list a{line-height:1.45}
+.lp-site .lp-publication-venue{display:block;font-size:.9rem;color:#40576a;margin:.2rem 0 0}
+.lp-site .lp-roster-names .lp-member-publications{margin:0}
+.lp-site .lp-roster-names>li:has(>.lp-member-publications[open]){grid-column:1/-1}
