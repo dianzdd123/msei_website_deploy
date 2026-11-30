@@ -14,6 +14,8 @@ await mkdir(outDir, { recursive: true });
 const browser = await chromium.launch({ headless: true });
 const page = await browser.newPage({ viewport: { width: 1440, height: 900 } });
 async function checkPeopleCover() {
+  const profileLinks = page.locator('a[href*="linkedin.com"], a[href*="scholar.google"], a[href*="twitter.com"]');
+  assert.equal(await profileLinks.count(), 0, 'The People directory should omit social profiles');
   const profiles = page.locator('#phd article');
   assert.equal(await profiles.count(), 6);
   assert.equal(await profiles.locator('img, a').count(), 0);
