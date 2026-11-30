@@ -12,11 +12,11 @@
         {
           "name": "Lab founder and principal investigator",
           "data": {
-            "name": "Dr Dandan Zhang",
+            "name": "D. Zhang",
             "role": "Lab founder and principal investigator",
             "affiliation": "Department of Bioengineering · Imperial College London",
             "research": "Adaptive physical intelligence for dexterous manipulation across scales",
-            "description": "Dandan is an Assistant Professor in the Department of Bioengineering at Imperial College London and founder of the Multi-Scale Embodied Intelligence Lab. Her research connects tactile sensing, robot learning, shared autonomy and optical and magnetic microrobotics.",
+            "description": "D. Zhang is an Assistant Professor in the Department of Bioengineering at Imperial College London and founder of the Multi-Scale Embodied Intelligence Lab. Her research connects tactile sensing, robot learning, shared autonomy and optical and magnetic microrobotics.",
             "topics": [
               "Tactile intelligence",
               "Adaptive robot learning",
@@ -76,7 +76,7 @@
         {
           "name": "PhD researcher",
           "data": {
-            "name": "Wen Fan",
+            "name": "W. Fan",
             "role": "PhD researcher",
             "id": "person-wen-fan",
             "topics": [
@@ -89,7 +89,7 @@
         {
           "name": "PhD researcher",
           "data": {
-            "name": "Jialin Lin",
+            "name": "J. Lin",
             "role": "PhD researcher",
             "id": "person-jialin-lin",
             "topics": [
@@ -102,7 +102,7 @@
         {
           "name": "PhD researcher",
           "data": {
-            "name": "Lan Wei",
+            "name": "L. Wei",
             "role": "PhD researcher",
             "id": "person-lan-wei",
             "topics": [
@@ -115,7 +115,7 @@
         {
           "name": "PhD researcher",
           "data": {
-            "name": "Zongcai Tan",
+            "name": "Z. Tan",
             "role": "PhD researcher",
             "id": "person-zongcai-tan",
             "topics": [
@@ -128,7 +128,7 @@
         {
           "name": "PhD researcher",
           "data": {
-            "name": "Piotr Blaszyk",
+            "name": "P. Blaszyk",
             "role": "PhD researcher",
             "id": "person-piotr-blaszyk",
             "topics": [
@@ -141,7 +141,7 @@
         {
           "name": "Co-supervised PhD researcher",
           "data": {
-            "name": "Nitirak Rayabphand",
+            "name": "N. Rayabphand",
             "role": "Co-supervised PhD researcher",
             "id": "person-nitirak-rayabphand",
             "topics": [
@@ -158,7 +158,7 @@
         {
           "name": "Visiting PDRA",
           "data": {
-            "name": "Qiming Liu",
+            "name": "Q. Liu",
             "role": "Visiting PDRA",
             "roleDetail": "Visiting Postdoctoral Research Associate",
             "affiliation": "Visiting from Shanghai Jiao Tong University",
@@ -189,11 +189,63 @@
     "msstudents": {
       "subsections": [
         {
-          "name": "MRes researcher",
+          "name": "MEng Biomedical Engineering",
           "data": {
-            "name": "Yongchen Wang",
-            "role": "MRes researcher",
-            "programmeGroup": "mres",
+            "name": "Y. Fei",
+            "role": "MEng Biomedical Engineering",
+            "programmeGroup": "MEng Biomedical Engineering",
+            "id": "person-yulan-fei",
+            "topics": [
+              "Depth estimation",
+              "Pose estimation"
+            ]
+          }
+        },
+        {
+          "name": "MRes Medical Robotics and Image-Guided Intervention",
+          "data": {
+            "name": "Y. Zhao",
+            "role": "MRes Medical Robotics and Image-Guided Intervention",
+            "programmeGroup": "MRes Medical Robotics and Image-Guided Intervention",
+            "id": "person-yacui-zhao",
+            "topics": [
+              "Tactile feedback",
+              "Vision–language–action models"
+            ]
+          }
+        },
+        {
+          "name": "MRes Medical Robotics and Image-Guided Intervention",
+          "data": {
+            "name": "X. Zheng",
+            "role": "MRes Medical Robotics and Image-Guided Intervention",
+            "programmeGroup": "MRes Medical Robotics and Image-Guided Intervention",
+            "id": "person-xinyu-zheng",
+            "topics": [
+              "Imitation learning",
+              "Real-to-sim-to-real transfer"
+            ]
+          }
+        },
+        {
+          "name": "MRes Medical Robotics and Image-Guided Intervention",
+          "data": {
+            "name": "Z. She",
+            "role": "MRes Medical Robotics and Image-Guided Intervention",
+            "programmeGroup": "MRes Medical Robotics and Image-Guided Intervention",
+            "id": "person-zhidan-she",
+            "topics": [
+              "Object representations",
+              "Multimodal perception"
+            ]
+          }
+        },
+        {
+          "name": "MRes Medical Robotics and Image-Guided Intervention",
+          "data": {
+            "name": "Y. Wang",
+            "role": "MRes Medical Robotics and Image-Guided Intervention",
+            "programmeGroup": "MRes Medical Robotics and Image-Guided Intervention",
             "id": "person-yongchen-wang",
             "topics": [
               "Shared control",
@@ -222,115 +274,11 @@
           }
         },
         {
-          "name": "MRes researcher",
+          "name": "MRes Medical Robotics and Image-Guided Intervention",
           "data": {
-            "name": "Yacui Zhao",
-            "role": "MRes researcher",
-            "programmeGroup": "mres",
-            "id": "person-yacui-zhao",
-            "topics": [
-              "Tactile feedback",
-              "Vision–language–action models"
-            ]
-          }
-        },
-        {
-          "name": "MRes researcher",
-          "data": {
-            "name": "Xinyu Zheng",
-            "role": "MRes researcher",
-            "programmeGroup": "mres",
-            "id": "person-xinyu-zheng",
-            "topics": [
-              "Imitation learning",
-              "Real-to-sim-to-real transfer"
-            ]
-          }
-        },
-        {
-          "name": "MRes researcher",
-          "data": {
-            "name": "Zhidan She",
-            "role": "MRes researcher",
-            "programmeGroup": "mres",
-            "id": "person-zhidan-she",
-            "topics": [
-              "Object representations",
-              "Multimodal perception"
-            ]
-          }
-        },
-        {
-          "name": "MRes researcher",
-          "data": {
-            "name": "Haotian Jiang",
-            "role": "MRes researcher",
-            "programmeGroup": "mres",
-            "id": "person-haotian-jiang",
-            "topics": [
-              "Multi-robot systems",
-              "Self-correction"
-            ]
-          }
-        },
-        {
-          "name": "MRes researcher",
-          "data": {
-            "name": "Liang Wang",
-            "role": "MRes researcher",
-            "programmeGroup": "mres",
-            "id": "person-liang-wang",
-            "topics": [
-              "Multimodal language models",
-              "Dynamic task allocation"
-            ]
-          }
-        },
-        {
-          "name": "MRes researcher",
-          "data": {
-            "name": "Mu Xing",
-            "role": "MRes researcher",
-            "programmeGroup": "mres",
-            "id": "person-mu-xing",
-            "topics": [
-              "Surgical skill assessment",
-              "Uncertainty estimation"
-            ]
-          }
-        },
-        {
-          "name": "MRes researcher",
-          "data": {
-            "name": "Zhouxuan Xia",
-            "role": "MRes researcher",
-            "programmeGroup": "mres",
-            "id": "person-zhouxuan-xia",
-            "topics": [
-              "Surgical robotics",
-              "Multimodal understanding"
-            ]
-          }
-        },
-        {
-          "name": "MRes researcher",
-          "data": {
-            "name": "Xinyuan Dou",
-            "role": "MRes researcher",
-            "programmeGroup": "mres",
-            "id": "person-xinyuan-dou",
-            "topics": [
-              "Human–robot interaction",
-              "Language-guided robotics"
-            ]
-          }
-        },
-        {
-          "name": "MRes researcher",
-          "data": {
-            "name": "Junlin Wu",
-            "role": "MRes researcher",
-            "programmeGroup": "mres",
+            "name": "J. Wu",
+            "role": "MRes Medical Robotics and Image-Guided Intervention",
+            "programmeGroup": "MRes Medical Robotics and Image-Guided Intervention",
             "id": "person-junlin-wu",
             "topics": [
               "Hierarchical planning",
@@ -339,24 +287,76 @@
           }
         },
         {
-          "name": "MSc researcher",
+          "name": "MRes Medical Robotics and Image-Guided Intervention",
           "data": {
-            "name": "Gaus Sayyad",
-            "role": "MSc researcher",
-            "programmeGroup": "msc-robotics",
-            "id": "person-gaus-sayyad",
+            "name": "X. Dou",
+            "role": "MRes Medical Robotics and Image-Guided Intervention",
+            "programmeGroup": "MRes Medical Robotics and Image-Guided Intervention",
+            "id": "person-xinyuan-dou",
             "topics": [
-              "Bimanual manipulation",
-              "Multimodal interfaces"
+              "Human–robot interaction",
+              "Language-guided robotics"
             ]
           }
         },
         {
-          "name": "MSc researcher",
+          "name": "MRes Medical Robotics and Image-Guided Intervention",
           "data": {
-            "name": "Sherlyn Ong",
-            "role": "MSc researcher",
-            "programmeGroup": "msc-ai",
+            "name": "H. Jiang",
+            "role": "MRes Medical Robotics and Image-Guided Intervention",
+            "programmeGroup": "MRes Medical Robotics and Image-Guided Intervention",
+            "id": "person-haotian-jiang",
+            "topics": [
+              "Multi-robot systems",
+              "Self-correction"
+            ]
+          }
+        },
+        {
+          "name": "MRes Medical Robotics and Image-Guided Intervention",
+          "data": {
+            "name": "L. Wang",
+            "role": "MRes Medical Robotics and Image-Guided Intervention",
+            "programmeGroup": "MRes Medical Robotics and Image-Guided Intervention",
+            "id": "person-liang-wang",
+            "topics": [
+              "Multimodal language models",
+              "Dynamic task allocation"
+            ]
+          }
+        },
+        {
+          "name": "MRes Medical Robotics and Image-Guided Intervention",
+          "data": {
+            "name": "M. Xing",
+            "role": "MRes Medical Robotics and Image-Guided Intervention",
+            "programmeGroup": "MRes Medical Robotics and Image-Guided Intervention",
+            "id": "person-mu-xing",
+            "topics": [
+              "Surgical skill assessment",
+              "Uncertainty estimation"
+            ]
+          }
+        },
+        {
+          "name": "MRes Medical Robotics and Image-Guided Intervention",
+          "data": {
+            "name": "Z. Xia",
+            "role": "MRes Medical Robotics and Image-Guided Intervention",
+            "programmeGroup": "MRes Medical Robotics and Image-Guided Intervention",
+            "id": "person-zhouxuan-xia",
+            "topics": [
+              "Surgical robotics",
+              "Multimodal understanding"
+            ]
+          }
+        },
+        {
+          "name": "MSc Artificial Intelligence Applications and Innovation",
+          "data": {
+            "name": "S. Ong",
+            "role": "MSc Artificial Intelligence Applications and Innovation",
+            "programmeGroup": "MSc Artificial Intelligence Applications and Innovation",
             "id": "person-sherlyn-ong",
             "topics": [
               "Personalisation",
@@ -365,11 +365,11 @@
           }
         },
         {
-          "name": "MSc researcher",
+          "name": "MSc Artificial Intelligence Applications and Innovation",
           "data": {
-            "name": "Erin Sarlak",
-            "role": "MSc researcher",
-            "programmeGroup": "msc-ai",
+            "name": "E. Sarlak",
+            "role": "MSc Artificial Intelligence Applications and Innovation",
+            "programmeGroup": "MSc Artificial Intelligence Applications and Innovation",
             "id": "person-erin-sarlak",
             "topics": [
               "Robot collaboration",
@@ -378,11 +378,11 @@
           }
         },
         {
-          "name": "MSc researcher",
+          "name": "MSc Artificial Intelligence Applications and Innovation",
           "data": {
-            "name": "Jonathan Wachsmuth",
-            "role": "MSc researcher",
-            "programmeGroup": "msc-ai",
+            "name": "J. Wachsmuth",
+            "role": "MSc Artificial Intelligence Applications and Innovation",
+            "programmeGroup": "MSc Artificial Intelligence Applications and Innovation",
             "id": "person-jonathan-wachsmuth",
             "topics": [
               "Biomedical machine learning",
@@ -391,24 +391,11 @@
           }
         },
         {
-          "name": "MEng researcher",
+          "name": "MEng Biomedical Engineering and Molecular Bioengineering",
           "data": {
-            "name": "Samuel Parsons",
-            "role": "MEng researcher",
-            "programmeGroup": "meng",
-            "id": "person-samuel-parsons",
-            "topics": [
-              "Vision-based touch",
-              "Force reconstruction"
-            ]
-          }
-        },
-        {
-          "name": "MEng researcher",
-          "data": {
-            "name": "Jessica Mead",
-            "role": "MEng researcher",
-            "programmeGroup": "meng",
+            "name": "J. Mead",
+            "role": "MEng Biomedical Engineering and Molecular Bioengineering",
+            "programmeGroup": "MEng Biomedical Engineering and Molecular Bioengineering",
             "id": "person-jessica-mead",
             "topics": [
               "Functionally graded materials",
@@ -417,16 +404,334 @@
           }
         },
         {
-          "name": "MEng researcher",
+          "name": "MEng Biomedical Engineering and Molecular Bioengineering",
           "data": {
-            "name": "Yulan Fei",
-            "role": "MEng researcher",
-            "programmeGroup": "meng",
-            "id": "person-yulan-fei",
+            "name": "S. Parsons",
+            "role": "MEng Biomedical Engineering and Molecular Bioengineering",
+            "programmeGroup": "MEng Biomedical Engineering and Molecular Bioengineering",
+            "id": "person-samuel-parsons",
             "topics": [
-              "Depth estimation",
-              "Pose estimation"
+              "Vision-based touch",
+              "Force reconstruction"
             ]
+          }
+        },
+        {
+          "name": "MRes Medical Robotics and Image-Guided Intervention",
+          "data": {
+            "name": "S. Ping",
+            "role": "MRes Medical Robotics and Image-Guided Intervention",
+            "id": "person-songming-ping",
+            "programmeGroup": "MRes Medical Robotics and Image-Guided Intervention"
+          }
+        },
+        {
+          "name": "MRes Medical Robotics and Image-Guided Intervention",
+          "data": {
+            "name": "Q. Chen",
+            "role": "MRes Medical Robotics and Image-Guided Intervention",
+            "id": "person-qi-chen",
+            "programmeGroup": "MRes Medical Robotics and Image-Guided Intervention"
+          }
+        },
+        {
+          "name": "MRes Medical Robotics and Image-Guided Intervention",
+          "data": {
+            "name": "C. Bi",
+            "role": "MRes Medical Robotics and Image-Guided Intervention",
+            "id": "person-chengmeng-bi",
+            "programmeGroup": "MRes Medical Robotics and Image-Guided Intervention"
+          }
+        },
+        {
+          "name": "MSc Biomedical Engineering (Computational Stream)",
+          "data": {
+            "name": "F. Verstraete",
+            "role": "MSc Biomedical Engineering (Computational Stream)",
+            "id": "person-felix-verstraete",
+            "programmeGroup": "MSc Biomedical Engineering (Computational Stream)"
+          }
+        },
+        {
+          "name": "MSc Biomedical Engineering (Computational Stream)",
+          "data": {
+            "name": "S. Bhouri",
+            "role": "MSc Biomedical Engineering (Computational Stream)",
+            "id": "person-sirine-bhouri",
+            "selectedWorks": [
+              {
+                "publicationId": "paper-tacverse-a-multisensor-dataset-and-benchmark-for-cross-sensor-vision-based-tactile-perception",
+                "title": "TacVerse: A Multisensor Dataset and Benchmark for Cross-Sensor Vision-Based Tactile Perception",
+                "year": "2026",
+                "type": "Journal Paper",
+                "venue": "Advanced Robotics Research, e70169",
+                "url": "https://doi.org/10.1002/adrr.70169",
+                "links": []
+              }
+            ],
+            "programmeGroup": "MSc Biomedical Engineering (Computational Stream)"
+          }
+        },
+        {
+          "name": "MSc Biomedical Engineering (Computational Stream)",
+          "data": {
+            "name": "M. AbuSadeh",
+            "role": "MSc Biomedical Engineering (Computational Stream)",
+            "id": "person-mohammed-abusadeh",
+            "programmeGroup": "MSc Biomedical Engineering (Computational Stream)"
+          }
+        },
+        {
+          "name": "MSc Biomedical Engineering (Computational Stream)",
+          "data": {
+            "name": "J. Shen",
+            "role": "MSc Biomedical Engineering (Computational Stream)",
+            "id": "person-junjie-shen",
+            "programmeGroup": "MSc Biomedical Engineering (Computational Stream)"
+          }
+        },
+        {
+          "name": "MSc Biomedical Engineering (Computational Stream)",
+          "data": {
+            "name": "H. Gao",
+            "role": "MSc Biomedical Engineering (Computational Stream)",
+            "id": "person-haowei-gao",
+            "programmeGroup": "MSc Biomedical Engineering (Computational Stream)"
+          }
+        },
+        {
+          "name": "MSc Biomedical Engineering (Computational Stream)",
+          "data": {
+            "name": "V. Greco",
+            "role": "MSc Biomedical Engineering (Computational Stream)",
+            "id": "person-virginia-greco",
+            "programmeGroup": "MSc Biomedical Engineering (Computational Stream)"
+          }
+        },
+        {
+          "name": "MSc Biomedical Engineering (Computational Stream)",
+          "data": {
+            "name": "M. Xie",
+            "role": "MSc Biomedical Engineering (Computational Stream)",
+            "id": "person-mengtong-xie",
+            "programmeGroup": "MSc Biomedical Engineering (Computational Stream)"
+          }
+        },
+        {
+          "name": "MSc Biomedical Engineering (Computational Stream)",
+          "data": {
+            "name": "L. Du",
+            "role": "MSc Biomedical Engineering (Computational Stream)",
+            "id": "person-linrui-du",
+            "programmeGroup": "MSc Biomedical Engineering (Computational Stream)"
+          }
+        },
+        {
+          "name": "MSc Biomedical Engineering (Computational Stream)",
+          "data": {
+            "name": "Y. Yao",
+            "role": "MSc Biomedical Engineering (Computational Stream)",
+            "id": "person-yuexin-yao",
+            "programmeGroup": "MSc Biomedical Engineering (Computational Stream)"
+          }
+        },
+        {
+          "name": "MSc Biomedical Engineering (Computational Stream)",
+          "data": {
+            "name": "Z. Chen",
+            "role": "MSc Biomedical Engineering (Computational Stream)",
+            "id": "person-ziye-chen",
+            "programmeGroup": "MSc Biomedical Engineering (Computational Stream)"
+          }
+        },
+        {
+          "name": "MSc Artificial Intelligence Applications and Innovation",
+          "data": {
+            "name": "W. Hong",
+            "role": "MSc Artificial Intelligence Applications and Innovation",
+            "id": "person-wenhao-hong",
+            "selectedWorks": [
+              {
+                "publicationId": "paper-tacverse-a-multisensor-dataset-and-benchmark-for-cross-sensor-vision-based-tactile-perception",
+                "title": "TacVerse: A Multisensor Dataset and Benchmark for Cross-Sensor Vision-Based Tactile Perception",
+                "year": "2026",
+                "type": "Journal Paper",
+                "venue": "Advanced Robotics Research, e70169",
+                "url": "https://doi.org/10.1002/adrr.70169",
+                "links": []
+              }
+            ],
+            "programmeGroup": "MSc Artificial Intelligence Applications and Innovation"
+          }
+        },
+        {
+          "name": "MSc Artificial Intelligence Applications and Innovation",
+          "data": {
+            "name": "G. Khurana",
+            "role": "MSc Artificial Intelligence Applications and Innovation",
+            "id": "person-gurmeher-khurana",
+            "selectedWorks": [
+              {
+                "publicationId": "paper-tacverse-a-multisensor-dataset-and-benchmark-for-cross-sensor-vision-based-tactile-perception",
+                "title": "TacVerse: A Multisensor Dataset and Benchmark for Cross-Sensor Vision-Based Tactile Perception",
+                "year": "2026",
+                "type": "Journal Paper",
+                "venue": "Advanced Robotics Research, e70169",
+                "url": "https://doi.org/10.1002/adrr.70169",
+                "links": []
+              }
+            ],
+            "programmeGroup": "MSc Artificial Intelligence Applications and Innovation"
+          }
+        },
+        {
+          "name": "MSc Artificial Intelligence Applications and Innovation",
+          "data": {
+            "name": "L. Ober",
+            "role": "MSc Artificial Intelligence Applications and Innovation",
+            "id": "person-lyson-ober",
+            "programmeGroup": "MSc Artificial Intelligence Applications and Innovation"
+          }
+        },
+        {
+          "name": "MSc Human and Biological Robotics",
+          "data": {
+            "name": "G. Sayyad",
+            "role": "MSc Human and Biological Robotics",
+            "programmeGroup": "MSc Human and Biological Robotics",
+            "id": "person-gaus-sayyad",
+            "topics": [
+              "Bimanual manipulation",
+              "Multimodal interfaces"
+            ]
+          }
+        },
+        {
+          "name": "MEng Biomedical Engineering and Molecular Bioengineering",
+          "data": {
+            "name": "D. Zahorovsky",
+            "role": "MEng Biomedical Engineering and Molecular Bioengineering",
+            "id": "person-denis-zahorovsky",
+            "selectedWorks": [
+              {
+                "publicationId": "paper-coarse-to-fine-learning-for-multi-pipette-localisation-in-robot-assisted-in-vivo-patch-clamp",
+                "title": "Coarse-to-Fine Learning for Multi-Pipette Localisation in Robot-Assisted In Vivo Patch-Clamp",
+                "year": "2025",
+                "type": "Conference Paper",
+                "venue": "IEEE IROS 2025",
+                "url": "https://arxiv.org/pdf/2504.01044?",
+                "links": [
+                  {
+                    "label": "Code",
+                    "url": "https://github.com/dianzdd123/Patch-Clamp-Localisation"
+                  },
+                  {
+                    "label": "Project",
+                    "url": "https://lannwei.github.io/Patch-Clamp-Localisation/"
+                  }
+                ]
+              }
+            ],
+            "programmeGroup": "MEng Biomedical Engineering and Molecular Bioengineering"
+          }
+        },
+        {
+          "name": "MEng Biomedical Engineering and Molecular Bioengineering",
+          "data": {
+            "name": "A. Timms",
+            "role": "MEng Biomedical Engineering and Molecular Bioengineering",
+            "id": "person-alexander-timms",
+            "selectedWorks": [
+              {
+                "publicationId": "paper-coarse-to-fine-learning-for-multi-pipette-localisation-in-robot-assisted-in-vivo-patch-clamp",
+                "title": "Coarse-to-Fine Learning for Multi-Pipette Localisation in Robot-Assisted In Vivo Patch-Clamp",
+                "year": "2025",
+                "type": "Conference Paper",
+                "venue": "IEEE IROS 2025",
+                "url": "https://arxiv.org/pdf/2504.01044?",
+                "links": [
+                  {
+                    "label": "Code",
+                    "url": "https://github.com/dianzdd123/Patch-Clamp-Localisation"
+                  },
+                  {
+                    "label": "Project",
+                    "url": "https://lannwei.github.io/Patch-Clamp-Localisation/"
+                  }
+                ]
+              }
+            ],
+            "programmeGroup": "MEng Biomedical Engineering and Molecular Bioengineering"
+          }
+        },
+        {
+          "name": "MSc Human and Biological Robotics",
+          "data": {
+            "name": "Y. Mao",
+            "role": "MSc Human and Biological Robotics",
+            "id": "person-yudong-mao",
+            "selectedWorks": [
+              {
+                "publicationId": "paper-deep-reinforcement-learning-based-semi-autonomous-control-for-magnetic-micro-robot-navigation-with-immersive-manipulation",
+                "title": "Deep Reinforcement Learning-Based Semi-Autonomous Control for Magnetic Micro-robot Navigation with Immersive Manipulation",
+                "year": "2025",
+                "type": "Conference Paper",
+                "venue": "IEEE ICRA 2025",
+                "url": "https://arxiv.org/pdf/2503.06359",
+                "links": [
+                  {
+                    "label": "Code",
+                    "url": "https://github.com/dianzdd123/DRL-MR-Microrobot"
+                  }
+                ]
+              }
+            ],
+            "programmeGroup": "MSc Human and Biological Robotics"
+          }
+        },
+        {
+          "name": "MSc Human and Biological Robotics",
+          "data": {
+            "name": "L. Flinn",
+            "role": "MSc Human and Biological Robotics",
+            "id": "person-louis-flinn",
+            "programmeGroup": "MSc Human and Biological Robotics"
+          }
+        },
+        {
+          "name": "MSc Human and Biological Robotics",
+          "data": {
+            "name": "Z. Hasan",
+            "role": "MSc Human and Biological Robotics",
+            "id": "person-zain-hasan",
+            "programmeGroup": "MSc Human and Biological Robotics"
+          }
+        },
+        {
+          "name": "MSc Human and Biological Robotics",
+          "data": {
+            "name": "J. Ing",
+            "role": "MSc Human and Biological Robotics",
+            "id": "person-julian-ing",
+            "programmeGroup": "MSc Human and Biological Robotics"
+          }
+        },
+        {
+          "name": "MSc Human and Biological Robotics",
+          "data": {
+            "name": "D. Sivaraman",
+            "role": "MSc Human and Biological Robotics",
+            "id": "person-d-jaya-kumar-sivaraman",
+            "programmeGroup": "MSc Human and Biological Robotics"
+          }
+        },
+        {
+          "name": "MSc Communications and Signal Processing",
+          "data": {
+            "name": "Z. Tao",
+            "role": "MSc Communications and Signal Processing",
+            "id": "person-zhenyang-tao",
+            "programmeGroup": "MSc Communications and Signal Processing"
           }
         }
       ]
@@ -455,33 +760,15 @@
     ],
     "groupprojects": [],
     "interns": {
-      "subsections": [
-        {
-          "name": "Intern",
-          "data": {
-            "name": "Zihao Tan (Harry Tan)",
-            "role": "Intern",
-            "id": "person-zihao-tan-harry-tan"
-          }
-        },
-        {
-          "name": "Intern",
-          "data": {
-            "name": "Li Feng Xuan",
-            "role": "Intern",
-            "id": "person-li-feng-xuan"
-          }
-        }
-      ]
+      "subsections": []
     },
     "alumni": {
       "subsections": [
         {
           "name": "Former research assistant",
           "data": {
-            "name": "Qingzheng Cong",
+            "name": "Q. Cong",
             "role": "Former research assistant",
-            "avatar": "/assets/avatar_imgs/qingzheng.png",
             "research": "Tactile perception, haptics and soft robotic manipulation",
             "topics": [
               "Tactile perception",
@@ -514,9 +801,8 @@
         {
           "name": "Former visiting PhD researcher",
           "data": {
-            "name": "Ziyuan Dong",
+            "name": "Z. Dong",
             "role": "Former visiting PhD researcher",
-            "avatar": "/assets/avatar_imgs/ziyuan.jpg",
             "affiliation": "Visited from Zhejiang University of Technology",
             "research": "Data-driven control for medical robotics",
             "topics": [
@@ -528,287 +814,343 @@
           }
         },
         {
-          "name": "MEng alumnus",
+          "name": "Doctoral alumnus",
           "data": {
-            "name": "Alexander Timms",
-            "role": "MEng",
-            "id": "person-alexander-timms",
-            "selectedWorks": [
-              {
-                "publicationId": "paper-coarse-to-fine-learning-for-multi-pipette-localisation-in-robot-assisted-in-vivo-patch-clamp",
-                "title": "Coarse-to-Fine Learning for Multi-Pipette Localisation in Robot-Assisted In Vivo Patch-Clamp",
-                "year": "2025",
-                "type": "Conference Paper",
-                "venue": "IEEE IROS 2025",
-                "url": "https://arxiv.org/pdf/2504.01044?",
-                "links": [
-                  {
-                    "label": "Code",
-                    "url": "https://github.com/dianzdd123/Patch-Clamp-Localisation"
-                  },
-                  {
-                    "label": "Project",
-                    "url": "https://lannwei.github.io/Patch-Clamp-Localisation/"
-                  }
-                ]
-              }
-            ]
-          }
-        },
-        {
-          "name": "MEng alumnus",
-          "data": {
-            "name": "Denis Zahorovsky",
-            "role": "MEng",
-            "id": "person-denis-zahorovsky",
-            "selectedWorks": [
-              {
-                "publicationId": "paper-coarse-to-fine-learning-for-multi-pipette-localisation-in-robot-assisted-in-vivo-patch-clamp",
-                "title": "Coarse-to-Fine Learning for Multi-Pipette Localisation in Robot-Assisted In Vivo Patch-Clamp",
-                "year": "2025",
-                "type": "Conference Paper",
-                "venue": "IEEE IROS 2025",
-                "url": "https://arxiv.org/pdf/2504.01044?",
-                "links": [
-                  {
-                    "label": "Code",
-                    "url": "https://github.com/dianzdd123/Patch-Clamp-Localisation"
-                  },
-                  {
-                    "label": "Project",
-                    "url": "https://lannwei.github.io/Patch-Clamp-Localisation/"
-                  }
-                ]
-              }
-            ]
-          }
-        },
-        {
-          "name": "MRes alumnus",
-          "data": {
-            "name": "Songming Ping",
-            "role": "MRes",
-            "id": "person-songming-ping"
-          }
-        },
-        {
-          "name": "MRes alumnus",
-          "data": {
-            "name": "Qi Chen",
-            "role": "MRes",
-            "id": "person-qi-chen"
-          }
-        },
-        {
-          "name": "MRes alumnus",
-          "data": {
-            "name": "Chengmeng Bi",
-            "role": "MRes",
-            "id": "person-chengmeng-bi"
-          }
-        },
-        {
-          "name": "MSc alumnus",
-          "data": {
-            "name": "Sirine Bhouri",
-            "role": "MSc",
-            "id": "person-sirine-bhouri",
-            "selectedWorks": [
-              {
-                "publicationId": "paper-tacverse-a-multisensor-dataset-and-benchmark-for-cross-sensor-vision-based-tactile-perception",
-                "title": "TacVerse: A Multisensor Dataset and Benchmark for Cross-Sensor Vision-Based Tactile Perception",
-                "year": "2026",
-                "type": "Journal Paper",
-                "venue": "Advanced Robotics Research, e70169",
-                "url": "https://doi.org/10.1002/adrr.70169",
-                "links": []
-              }
-            ]
-          }
-        },
-        {
-          "name": "MSc alumnus",
-          "data": {
-            "name": "Felix Verstraete",
-            "role": "MSc",
-            "id": "person-felix-verstraete"
-          }
-        },
-        {
-          "name": "MSc alumnus",
-          "data": {
-            "name": "Mohammed Abusadeh",
-            "role": "MSc",
-            "id": "person-mohammed-abusadeh"
-          }
-        },
-        {
-          "name": "MSc alumnus",
-          "data": {
-            "name": "Ziye Chen",
-            "role": "MSc",
-            "id": "person-ziye-chen"
-          }
-        },
-        {
-          "name": "MSc alumnus",
-          "data": {
-            "name": "Wenhao Hong",
-            "role": "MSc",
-            "id": "person-wenhao-hong",
-            "selectedWorks": [
-              {
-                "publicationId": "paper-tacverse-a-multisensor-dataset-and-benchmark-for-cross-sensor-vision-based-tactile-perception",
-                "title": "TacVerse: A Multisensor Dataset and Benchmark for Cross-Sensor Vision-Based Tactile Perception",
-                "year": "2026",
-                "type": "Journal Paper",
-                "venue": "Advanced Robotics Research, e70169",
-                "url": "https://doi.org/10.1002/adrr.70169",
-                "links": []
-              }
-            ]
-          }
-        },
-        {
-          "name": "MSc alumnus",
-          "data": {
-            "name": "Gurmeher Khurana",
-            "role": "MSc",
-            "id": "person-gurmeher-khurana",
-            "selectedWorks": [
-              {
-                "publicationId": "paper-tacverse-a-multisensor-dataset-and-benchmark-for-cross-sensor-vision-based-tactile-perception",
-                "title": "TacVerse: A Multisensor Dataset and Benchmark for Cross-Sensor Vision-Based Tactile Perception",
-                "year": "2026",
-                "type": "Journal Paper",
-                "venue": "Advanced Robotics Research, e70169",
-                "url": "https://doi.org/10.1002/adrr.70169",
-                "links": []
-              }
-            ]
-          }
-        },
-        {
-          "name": "MSc alumnus",
-          "data": {
-            "name": "Virginia Greco",
-            "role": "MSc",
-            "id": "person-virginia-greco"
-          }
-        },
-        {
-          "name": "MSc alumnus",
-          "data": {
-            "name": "Yuexin Yao",
-            "role": "MSc",
-            "id": "person-yuexin-yao"
-          }
-        },
-        {
-          "name": "MSc alumnus",
-          "data": {
-            "name": "Junjie Shen",
-            "role": "MSc",
-            "id": "person-junjie-shen"
-          }
-        },
-        {
-          "name": "MSc alumnus",
-          "data": {
-            "name": "Mengtong Xie",
-            "role": "MSc",
-            "id": "person-mengtong-xie"
-          }
-        },
-        {
-          "name": "MSc alumnus",
-          "data": {
-            "name": "Haowei Gao",
-            "role": "MSc",
-            "id": "person-haowei-gao"
-          }
-        },
-        {
-          "name": "MSc alumnus",
-          "data": {
-            "name": "Linrui Du",
-            "role": "MSc",
-            "id": "person-linrui-du"
-          }
-        },
-        {
-          "name": "MSc alumnus",
-          "data": {
-            "name": "Lyson Ober",
-            "role": "MSc",
-            "id": "person-lyson-ober"
-          }
-        },
-        {
-          "name": "MSc alumnus",
-          "data": {
-            "name": "Yudong Mao",
-            "role": "MSc",
-            "id": "person-yudong-mao",
-            "selectedWorks": [
-              {
-                "publicationId": "paper-deep-reinforcement-learning-based-semi-autonomous-control-for-magnetic-micro-robot-navigation-with-immersive-manipulation",
-                "title": "Deep Reinforcement Learning-Based Semi-Autonomous Control for Magnetic Micro-robot Navigation with Immersive Manipulation",
-                "year": "2025",
-                "type": "Conference Paper",
-                "venue": "IEEE ICRA 2025",
-                "url": "https://arxiv.org/pdf/2503.06359",
-                "links": [
-                  {
-                    "label": "Code",
-                    "url": "https://github.com/dianzdd123/DRL-MR-Microrobot"
-                  }
-                ]
-              }
-            ]
-          }
-        },
-        {
-          "name": "MSc alumnus",
-          "data": {
-            "name": "Zhenyang Tao",
-            "role": "MSc",
-            "id": "person-zhenyang-tao"
-          }
-        },
-        {
-          "name": "MSc alumnus",
-          "data": {
-            "name": "Louis Flinn",
-            "role": "MSc",
-            "id": "person-louis-flinn"
-          }
-        },
-        {
-          "name": "MSc alumnus",
-          "data": {
-            "name": "Zain Hasan",
-            "role": "MSc",
-            "id": "person-zain-hasan"
-          }
-        },
-        {
-          "name": "MSc alumnus",
-          "data": {
-            "name": "Julian Ing",
-            "role": "MSc",
-            "id": "person-julian-ing"
-          }
-        },
-        {
-          "name": "MSc alumnus",
-          "data": {
-            "name": "D. Jaya Kumar Sivaraman",
-            "role": "MSc",
-            "id": "person-d-jaya-kumar-sivaraman"
+            "name": "Y. Lin",
+            "role": "Co-supervised PhD researcher · graduated 2025",
+            "affiliation": "University of Bristol",
+            "research": "Reinforcement learning for bimanual operation with tactile sensors.",
+            "id": "person-y-lin"
           }
         }
       ]
     }
+  },
+  "supervision": {
+    "cohorts": {
+      "2026–2027": {
+        "MRes Bioengineering": [
+          {
+            "name": "S. Xie"
+          }
+        ],
+        "MEng Biomedical Engineering": [
+          {
+            "name": "R. Wong"
+          },
+          {
+            "name": "Y. Fei",
+            "id": "person-yulan-fei"
+          }
+        ],
+        "Year 3 Bioengineering": [
+          {
+            "name": "J. Bhardwaj"
+          },
+          {
+            "name": "J. Chen"
+          },
+          {
+            "name": "T. Harichandran"
+          },
+          {
+            "name": "Z. Ismaili"
+          },
+          {
+            "name": "G. E. Kelly"
+          },
+          {
+            "name": "M. Ma"
+          },
+          {
+            "name": "S. Shah"
+          },
+          {
+            "name": "L. M. Stevenson"
+          }
+        ]
+      },
+      "2025–2026": {
+        "MRes Medical Robotics and Image-Guided Intervention": [
+          {
+            "name": "Y. Zhao",
+            "id": "person-yacui-zhao"
+          },
+          {
+            "name": "X. Zheng",
+            "id": "person-xinyu-zheng"
+          },
+          {
+            "name": "Z. She",
+            "id": "person-zhidan-she"
+          },
+          {
+            "name": "Y. Wang",
+            "id": "person-yongchen-wang"
+          },
+          {
+            "name": "J. Wu",
+            "id": "person-junlin-wu"
+          },
+          {
+            "name": "X. Dou",
+            "id": "person-xinyuan-dou"
+          },
+          {
+            "name": "H. Jiang",
+            "id": "person-haotian-jiang"
+          },
+          {
+            "name": "L. Wang",
+            "id": "person-liang-wang"
+          },
+          {
+            "name": "M. Xing",
+            "id": "person-mu-xing"
+          },
+          {
+            "name": "Z. Xia",
+            "id": "person-zhouxuan-xia"
+          }
+        ],
+        "MSc Artificial Intelligence Applications and Innovation": [
+          {
+            "name": "S. Ong",
+            "id": "person-sherlyn-ong"
+          },
+          {
+            "name": "E. Sarlak",
+            "id": "person-erin-sarlak"
+          },
+          {
+            "name": "J. Wachsmuth",
+            "id": "person-jonathan-wachsmuth"
+          }
+        ],
+        "MEng Biomedical Engineering and Molecular Bioengineering": [
+          {
+            "name": "J. Mead",
+            "id": "person-jessica-mead"
+          },
+          {
+            "name": "S. Parsons",
+            "id": "person-samuel-parsons"
+          }
+        ],
+        "Year 3 Bioengineering": [
+          {
+            "name": "S. Ben Haj Hammouda"
+          },
+          {
+            "name": "L. Xu"
+          },
+          {
+            "name": "Y. R. Li"
+          },
+          {
+            "name": "M. C. S. Kwok"
+          },
+          {
+            "name": "T. Itoi"
+          },
+          {
+            "name": "V. Bamgboye"
+          },
+          {
+            "name": "R. Bidaoui"
+          },
+          {
+            "name": "A. Ono"
+          }
+        ]
+      },
+      "2024–2025": {
+        "MRes Medical Robotics and Image-Guided Intervention": [
+          {
+            "name": "S. Ping",
+            "id": "person-songming-ping"
+          },
+          {
+            "name": "E. Wang"
+          },
+          {
+            "name": "Q. Chen",
+            "id": "person-qi-chen"
+          },
+          {
+            "name": "C. Bi",
+            "id": "person-chengmeng-bi"
+          },
+          {
+            "name": "P. Blaszyk"
+          }
+        ],
+        "MSc Biomedical Engineering (Computational Stream)": [
+          {
+            "name": "F. Verstraete",
+            "id": "person-felix-verstraete"
+          },
+          {
+            "name": "S. Bhouri",
+            "id": "person-sirine-bhouri"
+          },
+          {
+            "name": "M. AbuSadeh",
+            "id": "person-mohammed-abusadeh"
+          },
+          {
+            "name": "J. Shen",
+            "id": "person-junjie-shen"
+          },
+          {
+            "name": "H. Gao",
+            "id": "person-haowei-gao"
+          },
+          {
+            "name": "V. Greco",
+            "id": "person-virginia-greco"
+          },
+          {
+            "name": "M. Xie",
+            "id": "person-mengtong-xie"
+          },
+          {
+            "name": "L. Du",
+            "id": "person-linrui-du"
+          },
+          {
+            "name": "Y. Yao",
+            "id": "person-yuexin-yao"
+          },
+          {
+            "name": "Z. Chen",
+            "id": "person-ziye-chen"
+          },
+          {
+            "name": "X. Zhang"
+          }
+        ],
+        "MSc Artificial Intelligence Applications and Innovation": [
+          {
+            "name": "W. Hong",
+            "id": "person-wenhao-hong"
+          },
+          {
+            "name": "G. Khurana",
+            "id": "person-gurmeher-khurana"
+          },
+          {
+            "name": "L. Ober",
+            "id": "person-lyson-ober"
+          }
+        ],
+        "MSc Human and Biological Robotics": [
+          {
+            "name": "E. G. Oyono"
+          },
+          {
+            "name": "M. Moubarak"
+          },
+          {
+            "name": "Z. Mao"
+          },
+          {
+            "name": "R. Sakhat"
+          },
+          {
+            "name": "Y. Sun"
+          },
+          {
+            "name": "G. Sayyad",
+            "id": "person-gaus-sayyad"
+          }
+        ],
+        "MEng Biomedical Engineering and Molecular Bioengineering": [
+          {
+            "name": "H. Rui"
+          },
+          {
+            "name": "D. Carpenter"
+          },
+          {
+            "name": "D. Zahorovsky",
+            "id": "person-denis-zahorovsky"
+          },
+          {
+            "name": "C.-L. Chen"
+          },
+          {
+            "name": "A. Timms",
+            "id": "person-alexander-timms"
+          }
+        ]
+      },
+      "2023–2024": {
+        "MRes Medical Robotics and Image-Guided Intervention": [
+          {
+            "name": "Z. Tan"
+          },
+          {
+            "name": "Y. Wang"
+          }
+        ],
+        "MSc Human and Biological Robotics": [
+          {
+            "name": "Y. Mao",
+            "id": "person-yudong-mao"
+          },
+          {
+            "name": "L. Flinn",
+            "id": "person-louis-flinn"
+          },
+          {
+            "name": "Z. Hasan",
+            "id": "person-zain-hasan"
+          },
+          {
+            "name": "J. Ing",
+            "id": "person-julian-ing"
+          },
+          {
+            "name": "D. Sivaraman",
+            "id": "person-d-jaya-kumar-sivaraman"
+          }
+        ],
+        "MSc Communications and Signal Processing": [
+          {
+            "name": "Z. Tao",
+            "id": "person-zhenyang-tao"
+          }
+        ]
+      }
+    },
+    "urop": [
+      {
+        "name": "S. Ben Haj Hammouda",
+        "year": "2026",
+        "research": "Co-author of the ICAC 2026 Best Student Paper on a compact 3D-printed soft finger."
+      },
+      {
+        "name": "J. Kwok",
+        "year": "2025",
+        "research": "UROP bursary for the design and development of magnetic microrobots for stimulated drug delivery."
+      }
+    ],
+    "bristol": [
+      {
+        "year": "2022–2023",
+        "programmes": [
+          "MEng Engineering Mathematics · 2 individual projects",
+          "MSc Engineering Mathematics · 1 individual project",
+          "MSc Robotics and Biorobotics · 9 dissertations"
+        ]
+      },
+      {
+        "year": "2021–2022",
+        "programmes": [
+          "MSc Robotics and Biorobotics · 10 dissertations"
+        ]
+      }
+    ]
   }
 }

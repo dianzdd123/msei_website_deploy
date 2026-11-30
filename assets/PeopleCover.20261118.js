@@ -17,13 +17,13 @@ export function peopleCover(intro) {
           node('img', {
             class: 'lp-team-bench',
             src: '/assets/illustrations/people-dandan-robotics-cartoon.webp',
-            alt: 'Cartoon of Dandan Zhang and a colleague testing a tabletop robot gripper.',
+            alt: 'Cartoon of D. Zhang and a colleague testing a tabletop robot gripper.',
             width: 1200, height: 800, decoding: 'async', fetchpriority: 'high'
           }),
           node('img', {
             class: 'lp-team-microscope',
             src: '/assets/illustrations/people-dandan-microscopy-cartoon.webp',
-            alt: 'Cartoon of Dandan Zhang positioning a microscope slide while a female PhD researcher adjusts the stage.',
+            alt: 'Cartoon of D. Zhang positioning a microscope slide while a female PhD researcher adjusts the stage.',
             width: 720, height: 480, decoding: 'async'
           })
         ])

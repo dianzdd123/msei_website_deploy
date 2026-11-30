@@ -78,7 +78,7 @@ function research(d){
 const members=x=>ar(x?.subsections).map(p=>p.data).filter(p=>p?.name);
 const person=p=>$('article',{class:'lp-person',id:p.id||undefined},[
   p.avatar?$('img',{class:'lp-person-image',src:p.avatar,alt:'Portrait of '+p.name,loading:'lazy'}):
-    $('span',{class:'lp-person-placeholder','aria-hidden':'true'},p.name.split(' ').slice(0,2).map(w=>w[0]).join('')),
+    null,
   $('div',{class:'lp-person-copy'},[
    $('h3',null,p.name),$('p',{class:'lp-person-role'},[p.role,p.roleDetail].filter(Boolean).join(' · ')),
    p.affiliation?$('p',{class:'lp-person-affiliation'},p.affiliation):null,
@@ -89,29 +89,58 @@ const person=p=>$('article',{class:'lp-person',id:p.id||undefined},[
      $('div',{class:'lp-reveal-body'},p.selectedWorks.slice(0,4).map(w=>$('p',null,a(w.title+' ↗',w.url))))]):null
   ])
 ]);
+function programmeDirectory(cohorts, profiles) {
+ const byId = new Map(profiles.map(profile => [profile.id, profile]));
+ return Object.entries(cohorts).map(([year, programmes]) =>
+   $('section', {class:'lp-roster-year'}, [
+     $('h3', null, year),
+     ...Object.entries(programmes).map(([programme, students]) =>
+       $('div', {class:'lp-roster-programme'}, [
+         $('h4', null, programme),
+         $('ul', {class:'lp-roster-names'}, students.map(student => {
+           const works = byId.get(student.id)?.selectedWorks || [];
+           return $('li', {id:student.id}, works.length
+             ? $('details', null, [$('summary', null, student.name),
+                 $('ul', {class:'lp-roster-works'}, works.map(work => $('li', null, a(work.title, work.url))))])
+             : student.name);
+         }))
+       ]))
+   ]));
+}
 function people(d){
- const s=d.team.sections||{}, phd=members(s.phdstudents),
- visiting=[...members(s.visitingresearchers),...members(s.researchassistants),...members(s.visitingphdstudents)],
- mres=members(s.msstudents),interns=members(s.interns),alumni=members(s.alumni);
+ const s=d.team.sections, directory=d.team.supervision;
+ const phd=members(s.phdstudents);
+ const phdCards=students=>grid(students.map(p=>$('article',{class:'lp-card',id:p.id},[
+   $('h3',null,p.name),ul(ar(p.topics))
+ ])));
  return screen([
   peopleCover(d.team.intro),
-  nav([['Leadership','leadership'],['PhD','phd'],['Visitors','visitors'],['MRes','mres'],['Alumni','alumni'],['Photos','photos']]),
-  section('01 / LEADERSHIP','Principal investigator.','The full academic biography is maintained on Dandan Zhang’s personal website.','leadership',
-    $('div',null,[grid(members(s.principalinvestigator).map(person),true),$('div',{class:'lp-after-grid'},button('Dandan Zhang’s website ↗','https://www.intelligentrobotics-acrossscales.com/',true))])),
-  section('02 / RESEARCHERS','PhD researchers.','Research on tactile intelligence, robotics, learning and control.','phd',
+  nav([['Leadership','leadership'],['PhD','phd'],['Visitors','visitors'],['Degree programmes','mres'],['UROP','urop'],['Alumni','alumni'],['Photos','photos']]),
+  section('Leadership','Principal investigator.','','leadership',
+    $('div',null,[grid(members(s.principalinvestigator).map(person),true),$('div',{class:'lp-after-grid'},button('D. Zhang’s personal website','https://www.intelligentrobotics-acrossscales.com/',true))])),
+  section('Doctoral supervision','PhD researchers.','','phd',
     $('div',null,[
-      grid(phd.map(p=>$('article',{class:'lp-card',id:p.id},[$('h3',null,p.name),ul(ar(p.topics))]))),
+      $('h3',{class:'lp-roster-subtitle'},'Imperial College London · primary supervision'),
+      phdCards(phd.filter(p=>p.role==='PhD researcher')),
+      $('h3',{class:'lp-roster-subtitle'},'University of Bristol · co-supervision'),
+      phdCards(phd.filter(p=>p.role==='Co-supervised PhD researcher')),
       $('div',{class:'lp-after-grid'},a('Student achievements and supervision outcomes','https://www.intelligentrobotics-acrossscales.com/research-blog/categories/student-achievements'))
     ])),
-  section('03 / EXCHANGES','Visitors and research staff.','Research exchanges and visiting appointments.','visitors',
-    visiting.length?grid(visiting.map(person)):panel('No current profiles','Check back for new research appointments.')),
-  section('04 / TRAINING','MRes and student researchers.','Students contributing to research across the programme.','mres',
-    mres.length?grid(mres.map(person)):panel('No profiles listed','Visit Opportunities for current pathways.')),
-  section('05 / HISTORY','Alumni and interns.','Earlier contributions and the extended group network.','alumni',
-    $('div',{class:'lp-archive'},[
-      interns.length?$('details',{class:'lp-reveal'},[$('summary',null,'Interns · '+interns.length),grid(interns.map(person))]):null,
-      alumni.length?$('details',{class:'lp-reveal'},[$('summary',null,'Alumni · '+alumni.length),grid(alumni.map(person))]):null
+  section('Research exchanges','Visiting researchers.','','visitors',
+    grid([...members(s.visitingresearchers),...members(s.researchassistants),...members(s.visitingphdstudents)].map(person))),
+  section('Project supervision','Degree programmes and project students.',
+    'MEng, MSc and MRes supervision by academic year. Year 3 Bioengineering students are listed separately within their cohort.','mres',
+    $('div',null,[
+      $('h3',{class:'lp-roster-institution'},'Imperial College London'),
+      ...programmeDirectory(directory.cohorts,members(s.msstudents)),
+      $('h3',{class:'lp-roster-institution'},'University of Bristol'),
+      $('p',null,'The Bristol record covers 22 individual projects. D. Zhang also taught and tutored the MSc Biorobotics Group Project in both years.'),
+      grid(directory.bristol.map(row=>$('article',{class:'lp-card'},[$('h4',null,row.year),ul(row.programmes)])),true)
     ])),
+  section('Undergraduate research','Undergraduate Research Opportunities Programme (UROP).','Imperial College London','urop',
+    grid(directory.urop.map(p=>$('article',{class:'lp-card'},[$('p',{class:'lp-plain-meta'},p.year),$('h3',null,p.name),$('p',null,p.research)])),true)),
+  section('Former members','Alumni and former research staff.','','alumni',
+    grid(members(s.alumni).map(person))),
   section('06 / GROUP LIFE','Collaboration and lab culture.','Research meetings, visits and group photographs.','photos',
     $('div',null,[F(d.gallery?.main,'lp-lab-photo'),$('div',{class:'lp-after-grid'},button('Photo archive',base+'/group-photo',true))])),
   foot('Join the next research question.','Explore PhD, MRes and collaborative research routes.')
@@ -284,7 +313,7 @@ export default {
        if(props.section==='application'&&props.slug==='microrobotics')names.push('microrobotics-content.json');
        if(props.section==='application'&&props.slug==='dexterous-manipulation')names.push('dexterous-manipulation-content.json');
        const entries=await Promise.all([...new Set(names)].map(async n=>{
-         const response=await fetch('/data/'+n+'?v=20261116papers',{cache:'no-cache'});
+         const response=await fetch('/data/'+n+(n==='team-content.json'?'?v=20261130-programmes':'?v=20261116papers'),{cache:'no-cache'});
          if(!response.ok)throw Error('Failed loading '+n);
          return [n,await response.json()];
        }));

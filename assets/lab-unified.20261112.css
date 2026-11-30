@@ -140,3 +140,14 @@
 
 .lp-project-grid .lp-project-figure img{aspect-ratio:16/10;object-fit:contain;background:#f5f8fb}
 .lp-project-grid .lp-project-figure figcaption{font-size:.875rem}
+
+.lp-site .lp-roster-institution{margin:2rem 0 1rem;font-size:1.65rem}
+.lp-site .lp-roster-subtitle{margin:1.5rem 0 .75rem;font-size:1.1rem}
+.lp-site .lp-roster-year{margin:1.5rem 0 2.5rem}
+.lp-site .lp-roster-year>h3{margin:0 0 .5rem;color:#004575;font-size:1.35rem}
+.lp-site .lp-roster-programme{display:grid;grid-template-columns:minmax(12rem,1fr) minmax(0,2fr);gap:1.5rem;padding:1rem 0;border-top:1px solid #dce7ed}
+.lp-site .lp-roster-programme h4{margin:0;font-size:1rem;line-height:1.5}
+.lp-site .lp-roster-names{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,10rem),1fr));align-items:start;gap:.45rem 1rem;list-style:none;padding:0;margin:0}
+.lp-site .lp-roster-names summary{color:#004575;cursor:pointer}
+.lp-site .lp-roster-works{padding-left:1rem;margin:.5rem 0;overflow-wrap:anywhere}
+@media(max-width:700px){.lp-site .lp-roster-programme{grid-template-columns:1fr;gap:.5rem}}
