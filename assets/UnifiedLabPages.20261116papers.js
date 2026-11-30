@@ -76,6 +76,23 @@ function research(d){
  ]);
 }
 const members=x=>ar(x?.subsections).map(p=>p.data).filter(p=>p?.name);
+function selectedPublications(member, compact=false) {
+ const works = ar(member.selectedWorks).filter(work =>
+   ['Accepted', 'Published'].includes(work.status) && work.title && work.venue && work.year && work.url
+ );
+ const items = works.length ? $('ul', {class:'lp-publication-list'}, works.map(work =>
+   $('li', null, [
+     a(work.title, work.url),
+     $('span', {class:'lp-publication-venue'}, [work.venue, work.year].join(' · '))
+   ])
+ )) : $('p', {class:'lp-publication-venue'}, 'No selected paper listed.');
+ return $('details', {class:'lp-member-publications'}, [
+   $('summary', null, compact ? member.name : 'Selected publications'),
+   $('div', {class:'lp-member-bibliography'}, [
+     compact ? $('strong', null, 'Selected publications') : null, items
+   ])
+ ]);
+}
 const person=p=>$('article',{class:'lp-person',id:p.id||undefined},[
   p.avatar?$('img',{class:'lp-person-image',src:p.avatar,alt:'Portrait of '+p.name,loading:'lazy'}):
     null,
@@ -84,9 +101,7 @@ const person=p=>$('article',{class:'lp-person',id:p.id||undefined},[
    p.affiliation?$('p',{class:'lp-person-affiliation'},p.affiliation):null,
    p.research||p.description?$('p',null,p.research||p.description):null,
    ul(ar(p.topics).slice(0,5)),links(p.links),
-   ar(p.selectedWorks).length?$('details',{class:'lp-reveal'},[
-     $('summary',null,'Selected publications'),
-     $('div',{class:'lp-reveal-body'},p.selectedWorks.slice(0,4).map(w=>$('p',null,a(w.title+' ↗',w.url))))]):null
+   selectedPublications(p)
   ])
 ]);
 function programmeDirectory(cohorts, profiles) {
@@ -98,11 +113,8 @@ function programmeDirectory(cohorts, profiles) {
        $('div', {class:'lp-roster-programme'}, [
          $('h4', null, programme),
          $('ul', {class:'lp-roster-names'}, students.map(student => {
-           const works = byId.get(student.id)?.selectedWorks || [];
-           return $('li', {id:student.id}, works.length
-             ? $('details', null, [$('summary', null, student.name),
-                 $('ul', {class:'lp-roster-works'}, works.map(work => $('li', null, a(work.title, work.url))))])
-             : student.name);
+           const profile = byId.get(student.id) || student;
+           return $('li', {id:student.id}, selectedPublications(profile, true));
          }))
        ]))
    ]));
@@ -111,7 +123,7 @@ function people(d){
  const s=d.team.sections, directory=d.team.supervision;
  const phd=members(s.phdstudents);
  const phdCards=students=>grid(students.map(p=>$('article',{class:'lp-card',id:p.id},[
-   $('h3',null,p.name),ul(ar(p.topics))
+   $('h3',null,p.name),ul(ar(p.topics)),selectedPublications(p)
  ])));
  return screen([
   peopleCover(d.team.intro),
@@ -138,7 +150,7 @@ function people(d){
       grid(directory.bristol.map(row=>$('article',{class:'lp-card'},[$('h4',null,row.year),ul(row.programmes)])),true)
     ])),
   section('Undergraduate research','Undergraduate Research Opportunities Programme (UROP).','Imperial College London','urop',
-    grid(directory.urop.map(p=>$('article',{class:'lp-card'},[$('p',{class:'lp-plain-meta'},p.year),$('h3',null,p.name),$('p',null,p.research)])),true)),
+    grid(directory.urop.map(p=>$('article',{class:'lp-card'},[$('p',{class:'lp-plain-meta'},p.year),$('h3',null,p.name),$('p',null,p.research),selectedPublications(p)])),true)),
   section('Former members','Alumni and former research staff.','','alumni',
     grid(members(s.alumni).map(person))),
   section('06 / GROUP LIFE','Collaboration and lab culture.','Research meetings, visits and group photographs.','photos',
@@ -313,7 +325,7 @@ export default {
        if(props.section==='application'&&props.slug==='microrobotics')names.push('microrobotics-content.json');
        if(props.section==='application'&&props.slug==='dexterous-manipulation')names.push('dexterous-manipulation-content.json');
        const entries=await Promise.all([...new Set(names)].map(async n=>{
-         const response=await fetch('/data/'+n+(n==='team-content.json'?'?v=20261130-programmes':'?v=20261116papers'),{cache:'no-cache'});
+         const response=await fetch('/data/'+n+(n==='team-content.json'?'?v=20261130-publications':'?v=20261116papers'),{cache:'no-cache'});
          if(!response.ok)throw Error('Failed loading '+n);
          return [n,await response.json()];
        }));

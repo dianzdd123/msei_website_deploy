@@ -18,11 +18,25 @@ async function checkPeopleCover() {
   assert.equal(await profileLinks.count(), 0, 'The People directory should omit social profiles');
   const profiles = page.locator('#phd article');
   assert.equal(await profiles.count(), 6);
-  assert.equal(await profiles.locator('img, a').count(), 0);
+  assert.equal(await profiles.locator('img').count(), 0);
   for (const profile of await profiles.all()) {
     assert.ok(await profile.locator('li').count() > 0, 'Each researcher should have research keywords');
   }
   assert.equal(await page.locator('#mres .lp-roster-names > li').count(), 72);
+  const entries = page.locator('#leadership .lp-person, #phd article, #visitors .lp-person, #mres .lp-roster-names > li, #urop article, #alumni .lp-person');
+  assert.equal(await entries.locator('.lp-member-publications').count(), await entries.count());
+  for (const profile of await profiles.all()) {
+    assert.ok(await profile.locator('.lp-publication-list a').count() > 0, 'Each doctoral profile should list accepted work');
+  }
+  const paperLinks = await page.locator('.lp-member-publications a').evaluateAll(links => links.map(link => link.href));
+  assert.ok(paperLinks.length > 0 && paperLinks.every(url =>
+    url.startsWith('https://') && !/arxiv\.org|10\.48550\/arxiv/i.test(url)
+  ), 'Papers should link to the published or accepted venue record');
+  const wang = page.locator('#person-yongchen-wang');
+  await wang.locator('summary').click();
+  assert.ok(await wang.getByText('Selected publications', {exact:true}).isVisible());
+  assert.equal(await wang.locator('a[href*="11776345"]').count(), 1);
+  await wang.locator('summary').click();
   assert.deepEqual(await page.locator('#urop article h3').allTextContents(), ['S. Ben Haj Hammouda', 'J. Kwok']);
   assert.equal(await page.locator('#person-qiming-liu h3').innerText(), 'Q. Liu');
   assert.equal(await page.locator('#person-qiming-liu img, #person-ziyuan-dong img, #person-qingzheng-cong img').count(), 0);

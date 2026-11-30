@@ -44,27 +44,25 @@
             "projectLabel": "Research programme",
             "selectedWorks": [
               {
-                "publicationId": "paper-a-vision-based-tactile-sensor-with-in-sensor-computing-paradigm-for-seamless-tactile-sensing-and-perception",
                 "title": "A vision-based tactile sensor with in-sensor computing paradigm for seamless tactile sensing and perception",
+                "venue": "Communications Engineering",
                 "year": "2026",
-                "type": "Journal Paper",
-                "venue": "Communications Engineering (advance online publication)",
                 "url": "https://doi.org/10.1038/s44172-026-00770-w",
-                "links": []
+                "status": "Published"
               },
               {
-                "publicationId": "paper-embodied-cross-domain-intelligence-in-biomedical-microrobots-a-review",
+                "title": "Design and Benchmarking of a Multimodality Sensor for Robotic Manipulation With GAN-Based Cross-Modality Interpretation",
+                "venue": "IEEE Transactions on Robotics 41, 1278–1295",
+                "year": "2025",
+                "url": "https://doi.org/10.1109/TRO.2025.3526296",
+                "status": "Published"
+              },
+              {
                 "title": "Embodied Cross-Domain Intelligence in Biomedical Microrobots: A Review",
-                "year": "2026",
-                "type": "Journal Paper",
                 "venue": "Cyborg and Bionic Systems, 7:0546",
+                "year": "2026",
                 "url": "https://doi.org/10.34133/cbsystems.0546",
-                "links": [
-                  {
-                    "label": "Project",
-                    "url": "https://nuounuou.github.io/Embodied-Cross-Domain-Intelligence-in-Biomedical-Microrobots-A-Review/"
-                  }
-                ]
+                "status": "Published"
               }
             ]
           }
@@ -83,6 +81,29 @@
               "Vision-based tactile sensing",
               "Physical-property learning",
               "Robot manipulation"
+            ],
+            "selectedWorks": [
+              {
+                "title": "A vision-based tactile sensor with in-sensor computing paradigm for seamless tactile sensing and perception",
+                "venue": "Communications Engineering",
+                "year": "2026",
+                "url": "https://doi.org/10.1038/s44172-026-00770-w",
+                "status": "Published"
+              },
+              {
+                "title": "i-Tac: Inverse Design of 3D-Printed Tactile Elastomers with Tuneable Optical and Mechanical Properties",
+                "venue": "Advanced Intelligent Systems 8(8), e202501200",
+                "year": "2026",
+                "url": "https://doi.org/10.1002/aisy.202501200",
+                "status": "Published"
+              },
+              {
+                "title": "ADM-DP: Adaptive Dynamic Modality Diffusion Policy through Vision-Tactile-Graph Fusion for Multi-Agent Manipulation",
+                "venue": "IEEE ICRA",
+                "year": "2026",
+                "url": "https://doi.org/10.1109/icra57385.2026.11696800",
+                "status": "Published"
+              }
             ]
           }
         },
@@ -96,6 +117,29 @@
               "Magnetic microrobotics",
               "Ultrasound imaging",
               "Sim-to-real learning"
+            ],
+            "selectedWorks": [
+              {
+                "title": "Design and Control of Modular Magnetic Millirobots for Multimodal Locomotion and Shape Reconfiguration",
+                "venue": "IEEE ICRA",
+                "year": "2026",
+                "url": "https://doi.org/10.1109/icra57385.2026.11697213",
+                "status": "Published"
+              },
+              {
+                "title": "Design and Benchmarking of a Multimodality Sensor for Robotic Manipulation With GAN-Based Cross-Modality Interpretation",
+                "venue": "IEEE Transactions on Robotics 41, 1278–1295",
+                "year": "2025",
+                "url": "https://doi.org/10.1109/TRO.2025.3526296",
+                "status": "Published"
+              },
+              {
+                "title": "Magnetic microrobots for in vivo cargo delivery: A review",
+                "venue": "Micromachines",
+                "year": "2024",
+                "url": "https://doi.org/10.3390/mi15050664",
+                "status": "Published"
+              }
             ]
           }
         },
@@ -109,6 +153,29 @@
               "Microscopy-based perception",
               "Optical microrobotics",
               "Sim-to-real image generation"
+            ],
+            "selectedWorks": [
+              {
+                "title": "A Dataset and Benchmarks for Deep Learning-Based Optical Microrobot Pose and Depth Perception",
+                "venue": "IEEE MARSS",
+                "year": "2025",
+                "url": "https://doi.org/10.1109/marss65887.2025.11072739",
+                "status": "Published"
+              },
+              {
+                "title": "TacVerse: A Multisensor Dataset and Benchmark for Cross-Sensor Vision-Based Tactile Perception",
+                "venue": "Advanced Robotics Research, e70169",
+                "year": "2026",
+                "url": "https://doi.org/10.1002/adrr.70169",
+                "status": "Published"
+              },
+              {
+                "title": "Coarse-to-Fine Learning for Multi-Pipette Localisation in Robot-Assisted In Vivo Patch-Clamp",
+                "venue": "IEEE IROS",
+                "year": "2025",
+                "url": "https://doi.org/10.1109/IROS60139.2025.11247284",
+                "status": "Published"
+              }
             ]
           }
         },
@@ -122,6 +189,29 @@
               "Optical microrobotics",
               "Physics-informed learning",
               "Shared control"
+            ],
+            "selectedWorks": [
+              {
+                "title": "A Digital Twin Framework for Virtual Visuo-Haptic Teleoperation of Complex-Shaped Optical Microrobots",
+                "venue": "IEEE MARSS",
+                "year": "2026",
+                "url": "https://doi.org/10.1109/marss70227.2026.11655765",
+                "status": "Published"
+              },
+              {
+                "title": "Physics-Informed Machine Learning for Efficient Sim-to-Real Data Augmentation in Micro-Object Pose Estimation",
+                "venue": "IEEE ICRA",
+                "year": "2026",
+                "url": "https://doi.org/10.1109/icra57385.2026.11696561",
+                "status": "Published"
+              },
+              {
+                "title": "Interactive OT Gym: A Reinforcement Learning-Based Interactive Optical tweezer (OT)-Driven Microrobotics Simulation Platform",
+                "venue": "IEEE ICRA",
+                "year": "2025",
+                "url": "https://doi.org/10.1109/ICRA55743.2025.11127419",
+                "status": "Published"
+              }
             ]
           }
         },
@@ -135,6 +225,15 @@
               "Surgical context awareness",
               "Multimodal learning",
               "AI for healthcare"
+            ],
+            "selectedWorks": [
+              {
+                "title": "Toward Trustworthy Robot-Assisted Sliding Palpation for Shallow Vessel Localisation with a Calibrated Digital Twin",
+                "venue": "ECCV Workshops · poster",
+                "year": "2026",
+                "url": "https://openreview.net/forum?id=Y773JFoPKY",
+                "status": "Accepted"
+              }
             ]
           }
         },
@@ -148,6 +247,22 @@
               "Magnetic swarms",
               "Microscale robotics",
               "Medical applications"
+            ],
+            "selectedWorks": [
+              {
+                "title": "Rapid Parallel Fabrication and Control of Diverse Microrobotic Structures with Magnetic Functionalization",
+                "venue": "Artificial Life",
+                "year": "2026",
+                "url": "https://doi.org/10.1162/ARTL.a.489",
+                "status": "Published"
+              },
+              {
+                "title": "Magni-DOME: An Open Platform for High-Resolution Light-Based and Magnetic Contactless Fabrication of Active Microstructures",
+                "venue": "IEEE MARSS",
+                "year": "2025",
+                "url": "https://doi.org/10.1109/MARSS65887.2025.11072766",
+                "status": "Published"
+              }
             ]
           }
         }
@@ -173,6 +288,15 @@
               {
                 "label": "SJTU research group",
                 "url": "https://irmv.sjtu.edu.cn/team/"
+              }
+            ],
+            "selectedWorks": [
+              {
+                "title": "Cognitive Navigation for Intelligent Mobile Robots: A Learning-Based Approach With Topological Memory Configuration",
+                "venue": "IEEE/CAA Journal of Automatica Sinica",
+                "year": "2024",
+                "url": "https://doi.org/10.1109/JAS.2024.124332",
+                "status": "Published"
               }
             ]
           }
@@ -252,22 +376,18 @@
             ],
             "selectedWorks": [
               {
-                "publicationId": "paper-context-aware-adaptive-shared-control-for-magnetically-driven-bimanual-dexterous-micromanipulation",
                 "title": "Context-Aware Adaptive Shared Control for Magnetically-Driven Bimanual Dexterous Micromanipulation",
+                "venue": "IEEE/RSJ IROS",
                 "year": "2026",
-                "type": "Preprint",
-                "venue": "arXiv:2603.14388",
-                "url": "https://arxiv.org/abs/2603.14388",
-                "links": []
+                "url": "https://doi.org/10.1109/iros61738.2026.11776345",
+                "status": "Published"
               },
               {
-                "publicationId": "paper-mag-vla-vision-language-action-model-for-bimanual-magnetically-actuated-microrobot-manipulation",
                 "title": "Mag-VLA: Vision-Language-Action Model for Bimanual Magnetically Actuated Microrobot Manipulation",
+                "venue": "IEEE MARSS",
                 "year": "2026",
-                "type": "Preprint",
-                "venue": "arXiv:2605.28486",
-                "url": "https://arxiv.org/abs/2605.28486",
-                "links": []
+                "url": "https://doi.org/10.1109/marss70227.2026.11655691",
+                "status": "Published"
               }
             ]
           }
@@ -421,7 +541,16 @@
             "name": "S. Ping",
             "role": "MRes Medical Robotics and Image-Guided Intervention",
             "id": "person-songming-ping",
-            "programmeGroup": "MRes Medical Robotics and Image-Guided Intervention"
+            "programmeGroup": "MRes Medical Robotics and Image-Guided Intervention",
+            "selectedWorks": [
+              {
+                "title": "Surgi-HDTMR: Closing the Sensorimotor Loop in Bimanual Microsurgery via Haptics, Digital Twin, and Mixed Reality",
+                "venue": "IEEE/RSJ IROS",
+                "year": "2026",
+                "url": "https://doi.org/10.1109/iros61738.2026.11776368",
+                "status": "Published"
+              }
+            ]
           }
         },
         {
@@ -448,7 +577,16 @@
             "name": "F. Verstraete",
             "role": "MSc Biomedical Engineering (Computational Stream)",
             "id": "person-felix-verstraete",
-            "programmeGroup": "MSc Biomedical Engineering (Computational Stream)"
+            "programmeGroup": "MSc Biomedical Engineering (Computational Stream)",
+            "selectedWorks": [
+              {
+                "title": "TactEx: An Explainable Multimodal Robotic Interaction Framework for Human-Like Touch and Hardness Estimation",
+                "venue": "IEEE ICRA",
+                "year": "2026",
+                "url": "https://doi.org/10.1109/icra57385.2026.11696509",
+                "status": "Published"
+              }
+            ]
           }
         },
         {
@@ -459,13 +597,18 @@
             "id": "person-sirine-bhouri",
             "selectedWorks": [
               {
-                "publicationId": "paper-tacverse-a-multisensor-dataset-and-benchmark-for-cross-sensor-vision-based-tactile-perception",
-                "title": "TacVerse: A Multisensor Dataset and Benchmark for Cross-Sensor Vision-Based Tactile Perception",
+                "title": "MultiDiffSense: Diffusion-Based Multi-Modal Visuo-Tactile Image Generation Conditioned on Object Shape and Contact Pose",
+                "venue": "IEEE ICRA",
                 "year": "2026",
-                "type": "Journal Paper",
+                "url": "https://doi.org/10.1109/icra57385.2026.11696419",
+                "status": "Published"
+              },
+              {
+                "title": "TacVerse: A Multisensor Dataset and Benchmark for Cross-Sensor Vision-Based Tactile Perception",
                 "venue": "Advanced Robotics Research, e70169",
+                "year": "2026",
                 "url": "https://doi.org/10.1002/adrr.70169",
-                "links": []
+                "status": "Published"
               }
             ],
             "programmeGroup": "MSc Biomedical Engineering (Computational Stream)"
@@ -477,7 +620,16 @@
             "name": "M. AbuSadeh",
             "role": "MSc Biomedical Engineering (Computational Stream)",
             "id": "person-mohammed-abusadeh",
-            "programmeGroup": "MSc Biomedical Engineering (Computational Stream)"
+            "programmeGroup": "MSc Biomedical Engineering (Computational Stream)",
+            "selectedWorks": [
+              {
+                "title": "TacEvo: Self-Evolving Architecture Discovery for Robotic Tactile Perception via LLM-Driven Quality-Diversity Search",
+                "venue": "IEEE/RSJ IROS",
+                "year": "2026",
+                "url": "https://doi.org/10.1109/iros61738.2026.11776110",
+                "status": "Published"
+              }
+            ]
           }
         },
         {
@@ -551,13 +703,18 @@
             "id": "person-wenhao-hong",
             "selectedWorks": [
               {
-                "publicationId": "paper-tacverse-a-multisensor-dataset-and-benchmark-for-cross-sensor-vision-based-tactile-perception",
                 "title": "TacVerse: A Multisensor Dataset and Benchmark for Cross-Sensor Vision-Based Tactile Perception",
-                "year": "2026",
-                "type": "Journal Paper",
                 "venue": "Advanced Robotics Research, e70169",
+                "year": "2026",
                 "url": "https://doi.org/10.1002/adrr.70169",
-                "links": []
+                "status": "Published"
+              },
+              {
+                "title": "Bridging Semantics and Physics with Constrained LLMs for Safe and Trustworthy Robotic Manipulation",
+                "venue": "ECCV Workshops · oral presentation",
+                "year": "2026",
+                "url": "https://openreview.net/forum?id=B0jFrZFmzl",
+                "status": "Accepted"
               }
             ],
             "programmeGroup": "MSc Artificial Intelligence Applications and Innovation"
@@ -571,13 +728,18 @@
             "id": "person-gurmeher-khurana",
             "selectedWorks": [
               {
-                "publicationId": "paper-tacverse-a-multisensor-dataset-and-benchmark-for-cross-sensor-vision-based-tactile-perception",
-                "title": "TacVerse: A Multisensor Dataset and Benchmark for Cross-Sensor Vision-Based Tactile Perception",
+                "title": "SARL: Spatially-Aware Self-Supervised Representation Learning for Visuo-Tactile Perception",
+                "venue": "IEEE ICRA",
                 "year": "2026",
-                "type": "Journal Paper",
+                "url": "https://doi.org/10.1109/icra57385.2026.11696245",
+                "status": "Published"
+              },
+              {
+                "title": "TacVerse: A Multisensor Dataset and Benchmark for Cross-Sensor Vision-Based Tactile Perception",
                 "venue": "Advanced Robotics Research, e70169",
+                "year": "2026",
                 "url": "https://doi.org/10.1002/adrr.70169",
-                "links": []
+                "status": "Published"
               }
             ],
             "programmeGroup": "MSc Artificial Intelligence Applications and Innovation"
@@ -613,22 +775,11 @@
             "id": "person-denis-zahorovsky",
             "selectedWorks": [
               {
-                "publicationId": "paper-coarse-to-fine-learning-for-multi-pipette-localisation-in-robot-assisted-in-vivo-patch-clamp",
                 "title": "Coarse-to-Fine Learning for Multi-Pipette Localisation in Robot-Assisted In Vivo Patch-Clamp",
+                "venue": "IEEE IROS",
                 "year": "2025",
-                "type": "Conference Paper",
-                "venue": "IEEE IROS 2025",
-                "url": "https://arxiv.org/pdf/2504.01044?",
-                "links": [
-                  {
-                    "label": "Code",
-                    "url": "https://github.com/dianzdd123/Patch-Clamp-Localisation"
-                  },
-                  {
-                    "label": "Project",
-                    "url": "https://lannwei.github.io/Patch-Clamp-Localisation/"
-                  }
-                ]
+                "url": "https://doi.org/10.1109/IROS60139.2025.11247284",
+                "status": "Published"
               }
             ],
             "programmeGroup": "MEng Biomedical Engineering and Molecular Bioengineering"
@@ -642,22 +793,11 @@
             "id": "person-alexander-timms",
             "selectedWorks": [
               {
-                "publicationId": "paper-coarse-to-fine-learning-for-multi-pipette-localisation-in-robot-assisted-in-vivo-patch-clamp",
                 "title": "Coarse-to-Fine Learning for Multi-Pipette Localisation in Robot-Assisted In Vivo Patch-Clamp",
+                "venue": "IEEE IROS",
                 "year": "2025",
-                "type": "Conference Paper",
-                "venue": "IEEE IROS 2025",
-                "url": "https://arxiv.org/pdf/2504.01044?",
-                "links": [
-                  {
-                    "label": "Code",
-                    "url": "https://github.com/dianzdd123/Patch-Clamp-Localisation"
-                  },
-                  {
-                    "label": "Project",
-                    "url": "https://lannwei.github.io/Patch-Clamp-Localisation/"
-                  }
-                ]
+                "url": "https://doi.org/10.1109/IROS60139.2025.11247284",
+                "status": "Published"
               }
             ],
             "programmeGroup": "MEng Biomedical Engineering and Molecular Bioengineering"
@@ -671,18 +811,11 @@
             "id": "person-yudong-mao",
             "selectedWorks": [
               {
-                "publicationId": "paper-deep-reinforcement-learning-based-semi-autonomous-control-for-magnetic-micro-robot-navigation-with-immersive-manipulation",
                 "title": "Deep Reinforcement Learning-Based Semi-Autonomous Control for Magnetic Micro-robot Navigation with Immersive Manipulation",
+                "venue": "IEEE ICRA",
                 "year": "2025",
-                "type": "Conference Paper",
-                "venue": "IEEE ICRA 2025",
-                "url": "https://arxiv.org/pdf/2503.06359",
-                "links": [
-                  {
-                    "label": "Code",
-                    "url": "https://github.com/dianzdd123/DRL-MR-Microrobot"
-                  }
-                ]
+                "url": "https://doi.org/10.1109/ICRA55743.2025.11128848",
+                "status": "Published"
               }
             ],
             "programmeGroup": "MSc Human and Biological Robotics"
@@ -777,22 +910,25 @@
             "id": "person-qingzheng-cong",
             "selectedWorks": [
               {
-                "publicationId": "paper-magicgripper-a-mini-magictac-integrated-gripper-enabling-multimodal-perception-in-contact-rich-manipulation",
-                "title": "MagicGripper: A Mini-MagicTac Integrated Gripper Enabling Multimodal Perception in Contact-Rich Manipulation",
-                "year": "2025",
-                "type": "Journal Paper",
-                "venue": "IEEE Transactions on Automation Science and Engineering 22, 24311–24332",
-                "url": "https://doi.org/10.1109/TASE.2025.3631485",
-                "links": []
+                "title": "TacEva: A Performance Evaluation Framework for Vision-Based Tactile Sensors",
+                "venue": "Advanced Intelligent Systems",
+                "year": "2026",
+                "url": "https://doi.org/10.1002/aisy.202501179",
+                "status": "Published"
               },
               {
-                "publicationId": "paper-tacverse-a-multisensor-dataset-and-benchmark-for-cross-sensor-vision-based-tactile-perception",
+                "title": "MagicGripper: A Mini-MagicTac Integrated Gripper Enabling Multimodal Perception in Contact-Rich Manipulation",
+                "venue": "IEEE Transactions on Automation Science and Engineering 22, 24311–24332",
+                "year": "2025",
+                "url": "https://doi.org/10.1109/TASE.2025.3631485",
+                "status": "Published"
+              },
+              {
                 "title": "TacVerse: A Multisensor Dataset and Benchmark for Cross-Sensor Vision-Based Tactile Perception",
-                "year": "2026",
-                "type": "Journal Paper",
                 "venue": "Advanced Robotics Research, e70169",
+                "year": "2026",
                 "url": "https://doi.org/10.1002/adrr.70169",
-                "links": []
+                "status": "Published"
               }
             ]
           }
@@ -809,7 +945,16 @@
               "Tactile servoing",
               "Medical robotics"
             ],
-            "id": "person-ziyuan-dong"
+            "id": "person-ziyuan-dong",
+            "selectedWorks": [
+              {
+                "title": "Model-Free Adaptive Iterative Learning Fault-Tolerant Control for Nonlinear Systems With Sensor Fault and Measurement Noise",
+                "venue": "China Automation Congress",
+                "year": "2023",
+                "url": "https://doi.org/10.1109/CAC59555.2023.10450928",
+                "status": "Published"
+              }
+            ]
           }
         },
         {
@@ -819,7 +964,23 @@
             "role": "Co-supervised PhD researcher · graduated 2025",
             "affiliation": "University of Bristol",
             "research": "Reinforcement learning for bimanual operation with tactile sensors.",
-            "id": "person-y-lin"
+            "id": "person-y-lin",
+            "selectedWorks": [
+              {
+                "title": "Bi-Touch: Bimanual Tactile Manipulation with Sim-to-Real Deep Reinforcement Learning",
+                "venue": "IEEE Robotics and Automation Letters 8(9), 5472–5479",
+                "year": "2023",
+                "url": "https://doi.org/10.1109/LRA.2023.3295991",
+                "status": "Published"
+              },
+              {
+                "title": "Tactile Saliency Prediction for Robust Sim-to-Real Tactile Control",
+                "venue": "IEEE/RSJ IROS",
+                "year": "2023",
+                "url": "https://doi.org/10.1109/IROS55552.2023.10341888",
+                "status": "Published"
+              }
+            ]
           }
         }
       ]
@@ -938,7 +1099,16 @@
         ],
         "Year 3 Bioengineering": [
           {
-            "name": "S. Ben Haj Hammouda"
+            "name": "S. Ben Haj Hammouda",
+            "selectedWorks": [
+              {
+                "title": "A Compact 3D-Printed Soft Finger with Cyclic Hydraulic Actuation",
+                "venue": "ICAC",
+                "year": "2026",
+                "url": "https://doi.org/10.1109/icac70325.2026.11712434",
+                "status": "Published"
+              }
+            ]
           },
           {
             "name": "L. Xu"
@@ -953,13 +1123,31 @@
             "name": "T. Itoi"
           },
           {
-            "name": "V. Bamgboye"
+            "name": "V. Bamgboye",
+            "selectedWorks": [
+              {
+                "title": "A Compact 3D-Printed Soft Finger with Cyclic Hydraulic Actuation",
+                "venue": "ICAC",
+                "year": "2026",
+                "url": "https://doi.org/10.1109/icac70325.2026.11712434",
+                "status": "Published"
+              }
+            ]
           },
           {
             "name": "R. Bidaoui"
           },
           {
-            "name": "A. Ono"
+            "name": "A. Ono",
+            "selectedWorks": [
+              {
+                "title": "A Compact 3D-Printed Soft Finger with Cyclic Hydraulic Actuation",
+                "venue": "ICAC",
+                "year": "2026",
+                "url": "https://doi.org/10.1109/icac70325.2026.11712434",
+                "status": "Published"
+              }
+            ]
           }
         ]
       },
@@ -970,7 +1158,16 @@
             "id": "person-songming-ping"
           },
           {
-            "name": "E. Wang"
+            "name": "E. Wang",
+            "selectedWorks": [
+              {
+                "title": "ADM-DP: Adaptive Dynamic Modality Diffusion Policy through Vision-Tactile-Graph Fusion for Multi-Agent Manipulation",
+                "venue": "IEEE ICRA",
+                "year": "2026",
+                "url": "https://doi.org/10.1109/icra57385.2026.11696800",
+                "status": "Published"
+              }
+            ]
           },
           {
             "name": "Q. Chen",
@@ -981,7 +1178,16 @@
             "id": "person-chengmeng-bi"
           },
           {
-            "name": "P. Blaszyk"
+            "name": "P. Blaszyk",
+            "selectedWorks": [
+              {
+                "title": "Toward Trustworthy Robot-Assisted Sliding Palpation for Shallow Vessel Localisation with a Calibrated Digital Twin",
+                "venue": "ECCV Workshops · poster",
+                "year": "2026",
+                "url": "https://openreview.net/forum?id=Y773JFoPKY",
+                "status": "Accepted"
+              }
+            ]
           }
         ],
         "MSc Biomedical Engineering (Computational Stream)": [
@@ -1045,13 +1251,31 @@
         ],
         "MSc Human and Biological Robotics": [
           {
-            "name": "E. G. Oyono"
+            "name": "E. G. Oyono",
+            "selectedWorks": [
+              {
+                "title": "Design and Control of Modular Magnetic Millirobots for Multimodal Locomotion and Shape Reconfiguration",
+                "venue": "IEEE ICRA",
+                "year": "2026",
+                "url": "https://doi.org/10.1109/icra57385.2026.11697213",
+                "status": "Published"
+              }
+            ]
           },
           {
             "name": "M. Moubarak"
           },
           {
-            "name": "Z. Mao"
+            "name": "Z. Mao",
+            "selectedWorks": [
+              {
+                "title": "A Compact 3D-Printed Soft Finger with Cyclic Hydraulic Actuation",
+                "venue": "ICAC",
+                "year": "2026",
+                "url": "https://doi.org/10.1109/icac70325.2026.11712434",
+                "status": "Published"
+              }
+            ]
           },
           {
             "name": "R. Sakhat"
@@ -1087,7 +1311,30 @@
       "2023–2024": {
         "MRes Medical Robotics and Image-Guided Intervention": [
           {
-            "name": "Z. Tan"
+            "name": "Z. Tan",
+            "selectedWorks": [
+              {
+                "title": "A Digital Twin Framework for Virtual Visuo-Haptic Teleoperation of Complex-Shaped Optical Microrobots",
+                "venue": "IEEE MARSS",
+                "year": "2026",
+                "url": "https://doi.org/10.1109/marss70227.2026.11655765",
+                "status": "Published"
+              },
+              {
+                "title": "Physics-Informed Machine Learning for Efficient Sim-to-Real Data Augmentation in Micro-Object Pose Estimation",
+                "venue": "IEEE ICRA",
+                "year": "2026",
+                "url": "https://doi.org/10.1109/icra57385.2026.11696561",
+                "status": "Published"
+              },
+              {
+                "title": "Interactive OT Gym: A Reinforcement Learning-Based Interactive Optical tweezer (OT)-Driven Microrobotics Simulation Platform",
+                "venue": "IEEE ICRA",
+                "year": "2025",
+                "url": "https://doi.org/10.1109/ICRA55743.2025.11127419",
+                "status": "Published"
+              }
+            ]
           },
           {
             "name": "Y. Wang"
@@ -1127,7 +1374,16 @@
       {
         "name": "S. Ben Haj Hammouda",
         "year": "2026",
-        "research": "Co-author of the ICAC 2026 Best Student Paper on a compact 3D-printed soft finger."
+        "research": "Co-author of the ICAC 2026 Best Student Paper on a compact 3D-printed soft finger.",
+        "selectedWorks": [
+          {
+            "title": "A Compact 3D-Printed Soft Finger with Cyclic Hydraulic Actuation",
+            "venue": "ICAC",
+            "year": "2026",
+            "url": "https://doi.org/10.1109/icac70325.2026.11712434",
+            "status": "Published"
+          }
+        ]
       },
       {
         "name": "J. Kwok",
