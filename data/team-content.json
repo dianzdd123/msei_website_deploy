@@ -30,10 +30,6 @@
                 "url": "https://profiles.imperial.ac.uk/d.zhang17"
               },
               {
-                "label": "ORCID",
-                "url": "https://orcid.org/0000-0001-7649-7605"
-              },
-              {
                 "label": "Contact",
                 "url": "mailto:d.zhang17@imperial.ac.uk"
               }
@@ -486,12 +482,6 @@
             "name": "Qingzheng Cong",
             "role": "Former research assistant",
             "avatar": "/assets/avatar_imgs/qingzheng.png",
-            "links": [
-              {
-                "label": "LinkedIn",
-                "url": "https://www.linkedin.com/in/qingzheng-cong-a41091258/"
-              }
-            ],
             "research": "Tactile perception, haptics and soft robotic manipulation",
             "topics": [
               "Tactile perception",
