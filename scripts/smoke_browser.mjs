@@ -22,6 +22,10 @@ async function checkPeopleCover() {
   for (const profile of await profiles.all()) {
     assert.ok(await profile.locator('li').count() > 0, 'Each researcher should have research keywords');
   }
+  assert.equal(await page.locator('#mres .lp-roster-names > li').count(), 72);
+  assert.deepEqual(await page.locator('#urop article h3').allTextContents(), ['S. Ben Haj Hammouda', 'J. Kwok']);
+  assert.equal(await page.locator('#person-ziyuan-dong img, #person-qingzheng-cong img').count(), 0);
+  assert.equal(await page.getByText(/\binterns?\b/i).count(), 0);
   const cover = page.locator('.lp-unified > .lp-team-hero');
   await cover.getByRole('heading', { name: 'The research team.', exact: true }).waitFor();
   assert.match(await cover.locator('.lp-lede').innerText(), /Multi-Scale Embodied Intelligence Lab/);
@@ -29,7 +33,7 @@ async function checkPeopleCover() {
     const action = cover.getByRole('link', { name: label, exact: true });
     assert.equal(await action.getAttribute('href'), '/msei_website/' + label.toLowerCase());
   }
-  const images = cover.getByRole('img', { name: /Dandan Zhang/ });
+  const images = cover.getByRole('img', { name: /D\. Zhang/ });
   assert.equal(await images.count(), 2, 'Both cartoons should feature Dandan Zhang');
   await images.evaluateAll(elements => Promise.all(elements.map(image => image.decode())));
   assert.equal(await cover.getByText('AI-generated illustrations', { exact: true }).count(), 0);
@@ -48,7 +52,7 @@ page.on('response', response => {
 });
 const routes = [
   { slug: '', title: /Multi-Scale Embodied Intelligence Lab/i, selector: '.lp-hero' },
-  { slug: 'people/', title: /research team/i, selector: '.lp-person', count: 3, content: 'Wen Fan' },
+  { slug: 'people/', title: /research team/i, selector: '.lp-person', count: 3, content: 'W. Fan' },
   { slug: 'team/', title: /research team/i, selector: '.lp-person', count: 3 },
   { slug: 'research/', title: /Experiments in dexterous manipulation/i, selector: '.lp-theme', count: 4 },
   { slug: 'research/microrobotics/', title: /microrobotics/i, selector: '.lp-research-work', count: 3 },
