@@ -14,6 +14,12 @@ await mkdir(outDir, { recursive: true });
 const browser = await chromium.launch({ headless: true });
 const page = await browser.newPage({ viewport: { width: 1440, height: 900 } });
 async function checkPeopleCover() {
+  const profiles = page.locator('#phd article');
+  assert.equal(await profiles.count(), 6);
+  assert.equal(await profiles.locator('img, a').count(), 0);
+  for (const profile of await profiles.all()) {
+    assert.ok(await profile.locator('li').count() > 0, 'Each researcher should have research keywords');
+  }
   const cover = page.locator('.lp-unified > .lp-team-hero');
   await cover.getByRole('heading', { name: 'The research team.', exact: true }).waitFor();
   assert.match(await cover.locator('.lp-lede').innerText(), /Multi-Scale Embodied Intelligence Lab/);
@@ -79,6 +85,14 @@ for (const test of routes) {
       assert.ok(count >= test.count, test.selector + ' needs ' + test.count + ' items, found ' + count);
     }
     if (test.content) assert.ok((await page.locator('.lp-site').innerText()).includes(test.content), 'Expected real research team content');
+    if (test.slug === 'research/') {
+      const figures = page.locator('#directions figure img');
+      assert.equal(await figures.count(), 3);
+      for (const figure of await figures.all()) {
+        await figure.scrollIntoViewIfNeeded();
+        await figure.evaluate(image => image.decode());
+      }
+    }
     if (test.slug === 'people/' || test.slug === 'team/') await checkPeopleCover();
     assert.equal(await page.locator('#app .global-main-content > .lp-site').count(), 1, 'Exactly one unified page root');
     assert.equal(await page.locator('.lp-main-navbar').count(), 1, 'Exactly one main navigation bar');

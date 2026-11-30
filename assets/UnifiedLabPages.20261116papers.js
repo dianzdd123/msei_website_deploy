@@ -44,7 +44,7 @@ function research(d){
   hero('Research','Experiments in dexterous manipulation','We study how robots sense contact, learn coordinated motion and change their physical configuration across scales.',
     {src:'/assets/research-outcomes/surgi-hdtmr-bench.webp',alt:'MSEI benchtop robotic microsurgery experiment.'},
     [['All research outcomes',base+'/projects'],['Publications',base+'/publications',true]]),
-  nav([['Research outcomes','vision'],['Applications','applications'],['Themes','themes'],['Platforms','platforms'],['Research roadmap','directions']]),
+  nav([['Research outcomes','vision'],['Applications','applications'],['Themes','themes'],['Platforms','platforms'],['Research vision','directions']]),
   section('RESEARCH OUTCOMES','From tactile contact to magnetic assembly','Selected experiments from the lab and its collaborators.','vision',
     $('div',null,[projectCards(ar(s.featuredWork).slice(0,4)),button('Explore all experiments',base+'/projects')])),
   section('02 / APPLICATIONS','Different physical settings.','Each application page connects physical tasks to methods and supporting research evidence.','applications',appcards(d)),
@@ -60,8 +60,18 @@ function research(d){
         ])))]) : null])),true)),
   section('04 / EXPERIMENTS','Research platforms.','Capabilities and their actual availability must be confirmed with the laboratory.','platforms',
     grid(ar(s.platforms).map(x=>$('article',{class:'lp-card'},[F(x,'lp-project-figure'),$('h3',null,x.title),$('p',null,x.description),a('Explore capabilities →',base+'/capabilities')])),true)),
-  section('RESEARCH ROADMAP','Future research directions','Dandan Zhang describes how these experiments inform the next stages of the programme.','directions',
-    a('Read the research vision and roadmap','https://www.intelligentrobotics-acrossscales.com/projects-2#dz-research-outlook')),
+  section('RESEARCH VISION','How should a robot adapt when a task changes?',
+    'A robot can change its body, how it interprets feedback, or how it moves. We study which change helps when objects, partners or physical conditions vary.','directions',
+    $('div',null,[
+      grid([
+        ['Body', 'i-Tac', 'Which fingertip should we build?', 'Changing the material changes both how the skin deforms and what the camera sees. We ask which properties make contact easier to sense for a given task.'],
+        ['Brain', 'ADM-DP', 'Which signal should guide the next action?', 'Vision shows where the object is. Touch reveals when it begins to slip. We study how a policy can shift its reliance on each signal during manipulation.'],
+        ['Behaviour', 'Bi-CAST', 'When should assistance change?', 'Two robotic arms can contribute different amounts of assistance while steering a magnetic robot. We ask how each arm should respond as the operator and task demand change.']
+      ].map(([label, study, title, question])=>$('article',{class:'lp-card'},[
+        F(studyFigures.get(study),'lp-project-figure'), eyebrow(label), $('h3',null,title), $('p',null,question)
+      ]))),
+      $('div',{class:'lp-after-grid'},a('Read Dandan Zhang’s research vision','https://www.intelligentrobotics-acrossscales.com/projects-2#dz-research-outlook'))
+    ])),
   foot('Explore scientific collaboration.','Connect with the team about new questions and research partnerships.')
  ]);
 }
@@ -88,7 +98,11 @@ function people(d){
   nav([['Leadership','leadership'],['PhD','phd'],['Visitors','visitors'],['MRes','mres'],['Alumni','alumni'],['Photos','photos']]),
   section('01 / LEADERSHIP','Principal investigator.','The full academic biography is maintained on Dandan Zhang’s personal website.','leadership',
     $('div',null,[grid(members(s.principalinvestigator).map(person),true),$('div',{class:'lp-after-grid'},button('Dandan Zhang’s website ↗','https://www.intelligentrobotics-acrossscales.com/',true))])),
-  section('02 / RESEARCHERS','PhD researchers.','Research on tactile intelligence, robotics, learning and control.','phd',grid(phd.map(person))),
+  section('02 / RESEARCHERS','PhD researchers.','Research on tactile intelligence, robotics, learning and control.','phd',
+    $('div',null,[
+      grid(phd.map(p=>$('article',{class:'lp-card',id:p.id},[$('h3',null,p.name),ul(ar(p.topics))]))),
+      $('div',{class:'lp-after-grid'},a('Student achievements and supervision outcomes','https://www.intelligentrobotics-acrossscales.com/research-blog/categories/student-achievements'))
+    ])),
   section('03 / EXCHANGES','Visitors and research staff.','Research exchanges and visiting appointments.','visitors',
     visiting.length?grid(visiting.map(person)):panel('No current profiles','Check back for new research appointments.')),
   section('04 / TRAINING','MRes and student researchers.','Students contributing to research across the programme.','mres',

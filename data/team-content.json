@@ -2,7 +2,7 @@
   "metadata": {
     "title": "Our team",
     "description": "Researchers, visiting colleagues, project students and alumni of the Multi-Scale Embodied Intelligence Lab.",
-    "lastUpdated": "2026-11-11",
+    "lastUpdated": "2026-11-30",
     "sourceUrl": "https://www.intelligentrobotics-acrossscales.com/blank"
   },
   "intro": "Meet the researchers and colleagues of the Multi-Scale Embodied Intelligence Lab. Our research connects robotics, machine learning and bioengineering across scales.",
@@ -82,54 +82,11 @@
           "data": {
             "name": "Wen Fan",
             "role": "PhD researcher",
-            "avatar": "/assets/avatar_imgs/wen.jpg",
-            "links": [
-              {
-                "label": "LinkedIn",
-                "url": "https://www.linkedin.com/in/wen-fan-623947282/"
-              }
-            ],
-            "affiliation": "Department of Bioengineering · Imperial College London",
-            "research": "Tactile perception and manipulation",
+            "id": "person-wen-fan",
             "topics": [
               "Vision-based tactile sensing",
               "Physical-property learning",
               "Robot manipulation"
-            ],
-            "id": "person-wen-fan",
-            "selectedWorks": [
-              {
-                "publicationId": "paper-a-vision-based-tactile-sensor-with-in-sensor-computing-paradigm-for-seamless-tactile-sensing-and-perception",
-                "title": "A vision-based tactile sensor with in-sensor computing paradigm for seamless tactile sensing and perception",
-                "year": "2026",
-                "type": "Journal Paper",
-                "venue": "Communications Engineering (advance online publication)",
-                "url": "https://doi.org/10.1038/s44172-026-00770-w",
-                "links": []
-              },
-              {
-                "publicationId": "paper-i-tac-inverse-design-of-3d-printed-tactile-elastomers-with-tuneable-optical-and-mechanical-properties",
-                "title": "i-Tac: Inverse Design of 3D-Printed Tactile Elastomers with Tuneable Optical and Mechanical Properties",
-                "year": "2026",
-                "type": "Journal Paper",
-                "venue": "Advanced Intelligent Systems 8(8), e202501200",
-                "url": "https://doi.org/10.1002/aisy.202501200",
-                "links": []
-              },
-              {
-                "publicationId": "paper-adm-dp-adaptive-dynamic-modality-diffusion-policy-through-vision-tactile-graph-fusion-for-multi-agent-manipulation",
-                "title": "ADM-DP: Adaptive Dynamic Modality Diffusion Policy through Vision-Tactile-Graph Fusion for Multi-Agent Manipulation",
-                "year": "2026",
-                "type": "Conference Paper",
-                "venue": "IEEE ICRA 2026",
-                "url": "https://arxiv.org/abs/2602.21622",
-                "links": [
-                  {
-                    "label": "Code",
-                    "url": "https://github.com/dianzdd123/ADM_DP"
-                  }
-                ]
-              }
             ]
           }
         },
@@ -138,40 +95,11 @@
           "data": {
             "name": "Jialin Lin",
             "role": "PhD researcher",
-            "avatar": "/assets/avatar_imgs/Linjialin.png",
-            "links": [
-              {
-                "label": "LinkedIn",
-                "url": "https://www.linkedin.com/in/jialin-lin-128469223/"
-              }
-            ],
-            "affiliation": "Department of Bioengineering · Imperial College London",
-            "research": "Magnetic microrobotics",
+            "id": "person-jialin-lin",
             "topics": [
               "Magnetic microrobotics",
               "Ultrasound imaging",
               "Sim-to-real learning"
-            ],
-            "id": "person-jialin-lin",
-            "selectedWorks": [
-              {
-                "publicationId": "paper-dexterousmag-a-reconfigurable-electromagnetic-actuation-system-for-miniature-helical-robot",
-                "title": "DexterousMag: A Reconfigurable Electromagnetic Actuation System for Miniature Helical Robot",
-                "year": "2026",
-                "type": "Preprint",
-                "venue": "arXiv:2603.14396",
-                "url": "https://arxiv.org/abs/2603.14396",
-                "links": []
-              },
-              {
-                "publicationId": "paper-design-and-control-of-modular-magnetic-millirobots-for-multimodal-locomotion-and-shape-reconfiguration",
-                "title": "Design and Control of Modular Magnetic Millirobots for Multimodal Locomotion and Shape Reconfiguration",
-                "year": "2026",
-                "type": "Conference Paper",
-                "venue": "IEEE ICRA 2026",
-                "url": "https://arxiv.org/abs/2602.19346",
-                "links": []
-              }
             ]
           }
         },
@@ -180,54 +108,11 @@
           "data": {
             "name": "Lan Wei",
             "role": "PhD researcher",
-            "avatar": "/assets/avatar_imgs/Lan_Wei.jpg",
-            "links": [
-              {
-                "label": "Google Scholar",
-                "url": "https://scholar.google.com/citations?user=DOkab9UAAAAJ&hl=en"
-              }
-            ],
-            "affiliation": "Department of Bioengineering · Imperial College London",
-            "research": "Machine learning for optical microrobots",
+            "id": "person-lan-wei",
             "topics": [
               "Microscopy-based perception",
               "Optical microrobotics",
               "Sim-to-real image generation"
-            ],
-            "id": "person-lan-wei",
-            "selectedWorks": [
-              {
-                "publicationId": "paper-dual-control-frequency-aware-diffusion-model-for-depth-dependent-optical-microrobot-microscopy-image-generation",
-                "title": "Dual-Control Frequency-Aware Diffusion Model for Depth-Dependent Optical Microrobot Microscopy Image Generation",
-                "year": "2026",
-                "type": "Preprint",
-                "venue": "arXiv:2604.11680",
-                "url": "https://arxiv.org/abs/2604.11680",
-                "links": []
-              },
-              {
-                "publicationId": "paper-physics-informed-machine-learning-with-adaptive-grids-for-optical-microrobot-depth-estimation",
-                "title": "Physics-Informed Machine Learning with Adaptive Grids for Optical Microrobot Depth Estimation",
-                "year": "2025",
-                "type": "Conference Paper",
-                "venue": "IEEE CBS 2025",
-                "url": "https://arxiv.org/abs/2509.02343",
-                "links": [
-                  {
-                    "label": "Code",
-                    "url": "https://github.com/dianzdd123/CBS2025"
-                  }
-                ]
-              },
-              {
-                "publicationId": "paper-tacverse-a-multisensor-dataset-and-benchmark-for-cross-sensor-vision-based-tactile-perception",
-                "title": "TacVerse: A Multisensor Dataset and Benchmark for Cross-Sensor Vision-Based Tactile Perception",
-                "year": "2026",
-                "type": "Journal Paper",
-                "venue": "Advanced Robotics Research, e70169",
-                "url": "https://doi.org/10.1002/adrr.70169",
-                "links": []
-              }
             ]
           }
         },
@@ -236,71 +121,11 @@
           "data": {
             "name": "Zongcai Tan",
             "role": "PhD researcher",
-            "avatar": "/assets/avatar_imgs/zongcai.jpeg",
-            "affiliation": "Department of Bioengineering · Imperial College London",
-            "research": "Physics-informed microrobot control",
+            "id": "person-zongcai-tan",
             "topics": [
               "Optical microrobotics",
               "Physics-informed learning",
               "Shared control"
-            ],
-            "id": "person-zongcai-tan",
-            "selectedWorks": [
-              {
-                "publicationId": "paper-a-digital-twin-framework-for-virtual-visuo-haptic-teleoperation-of-complex-shaped-optical-microrobots",
-                "title": "A Digital Twin Framework for Virtual Visuo-Haptic Teleoperation of Complex-Shaped Optical Microrobots",
-                "year": "2026",
-                "type": "Preprint",
-                "venue": "arXiv:2605.28448",
-                "url": "https://arxiv.org/abs/2605.28448",
-                "links": [
-                  {
-                    "label": "Code",
-                    "url": "https://github.com/dianzdd123/ot-haptic-feedback-digital-twin/tree/main"
-                  }
-                ]
-              },
-              {
-                "publicationId": "paper-physics-informed-machine-learning-for-efficient-sim-to-real-data-augmentation-in-micro-object-pose-estimation",
-                "title": "Physics-Informed Machine Learning for Efficient Sim-to-Real Data Augmentation in Micro-Object Pose Estimation",
-                "year": "2026",
-                "type": "Conference Paper",
-                "venue": "IEEE ICRA 2026",
-                "url": "https://arxiv.org/abs/2511.16494",
-                "links": [
-                  {
-                    "label": "Code",
-                    "url": "https://github.com/dianzdd123/Micro_Object_Sim2Real"
-                  }
-                ]
-              }
-            ]
-          }
-        },
-        {
-          "name": "PhD researcher",
-          "data": {
-            "name": "Kangyi Lu",
-            "role": "PhD researcher",
-            "avatar": "/assets/avatar_imgs/kangyi-lu-2026.jpg",
-            "affiliation": "Department of Bioengineering · Imperial College London",
-            "research": "Autonomous microrobots and micromanipulation",
-            "topics": [
-              "Micromanipulation",
-              "Physics-informed AI",
-              "Magnetic robot navigation"
-            ],
-            "id": "person-kangyi-lu",
-            "selectedWorks": [
-              {
-                "publicationId": "paper-mag-vla-vision-language-action-model-for-bimanual-magnetically-actuated-microrobot-manipulation",
-                "title": "Mag-VLA: Vision-Language-Action Model for Bimanual Magnetically Actuated Microrobot Manipulation",
-                "year": "2026",
-                "type": "Preprint",
-                "venue": "arXiv:2605.28486",
-                "url": "https://arxiv.org/abs/2605.28486",
-                "links": []
-              }
             ]
           }
         },
@@ -309,41 +134,11 @@
           "data": {
             "name": "Piotr Blaszyk",
             "role": "PhD researcher",
-            "affiliation": "Department of Bioengineering · Imperial College London",
-            "research": "AI for healthcare and surgical context awareness",
+            "id": "person-piotr-blaszyk",
             "topics": [
               "Surgical context awareness",
               "Multimodal learning",
               "AI for healthcare"
-            ],
-            "avatar": "/assets/avatar_imgs/piotr-blaszyk-2026.jpg",
-            "id": "person-piotr-blaszyk",
-            "selectedWorks": [
-              {
-                "title": "Toward Trustworthy Robot-Assisted Sliding Palpation for Shallow Vessel Localisation with a Calibrated Digital Twin",
-                "year": "2026",
-                "type": "Preprint",
-                "venue": "arXiv:2608.29396",
-                "url": "https://arxiv.org/abs/2608.29396",
-                "authors": [
-                  "Piotr Blaszyk",
-                  "Wen Fan",
-                  "Kaizhong Deng",
-                  "Daniel Elson",
-                  "Dandan Zhang"
-                ],
-                "source": "https://arxiv.org/abs/2608.29396",
-                "links": [
-                  {
-                    "label": "Robot-control code",
-                    "url": "https://github.com/dianzdd123/shallow-vessel-palpation-robot-control"
-                  },
-                  {
-                    "label": "Archived software",
-                    "url": "https://zenodo.org/records/21958190"
-                  }
-                ]
-              }
             ]
           }
         },
@@ -352,48 +147,11 @@
           "data": {
             "name": "Nitirak Rayabphand",
             "role": "Co-supervised PhD researcher",
-            "avatar": "/assets/avatar_imgs/Fern.jpeg",
-            "links": [
-              {
-                "label": "LinkedIn",
-                "url": "https://www.linkedin.com/in/nitirak-rayabphand-80611a216/"
-              },
-              {
-                "label": "Bristol profile",
-                "url": "https://research-information.bris.ac.uk/en/persons/nitirak-rayabphand/"
-              },
-              {
-                "label": "ORCID",
-                "url": "https://orcid.org/0000-0001-5251-2196"
-              }
-            ],
-            "affiliation": "University of Bristol",
-            "research": "Magnetic swarm robotics",
+            "id": "person-nitirak-rayabphand",
             "topics": [
               "Magnetic swarms",
               "Microscale robotics",
               "Medical applications"
-            ],
-            "id": "person-nitirak-rayabphand",
-            "selectedWorks": [
-              {
-                "publicationId": "paper-rapid-parallel-fabrication-and-control-of-diverse-microrobotic-structures-with-magnetic-functionalization",
-                "title": "Rapid Parallel Fabrication and Control of Diverse Microrobotic Structures with Magnetic Functionalization",
-                "year": "2026",
-                "type": "Journal Paper",
-                "venue": "Artificial Life (online ahead of print)",
-                "url": "https://doi.org/10.1162/ARTL.a.489",
-                "links": []
-              },
-              {
-                "publicationId": "paper-magni-dome-an-open-platform-for-high-resolution-light-based-and-magnetic-contactless-fabrication-of-active-microstructures",
-                "title": "Magni-DOME: An Open Platform for High-Resolution Light-Based and Magnetic Contactless Fabrication of Active Microstructures",
-                "year": "2025",
-                "type": "Conference Paper",
-                "venue": "IEEE MARSS 2025",
-                "url": "https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11072766",
-                "links": []
-              }
             ]
           }
         }
