@@ -24,7 +24,8 @@ async function checkPeopleCover() {
   }
   assert.equal(await page.locator('#mres .lp-roster-names > li').count(), 72);
   assert.deepEqual(await page.locator('#urop article h3').allTextContents(), ['S. Ben Haj Hammouda', 'J. Kwok']);
-  assert.equal(await page.locator('#person-ziyuan-dong img, #person-qingzheng-cong img').count(), 0);
+  assert.equal(await page.locator('#person-qiming-liu h3').innerText(), 'Q. Liu');
+  assert.equal(await page.locator('#person-qiming-liu img, #person-ziyuan-dong img, #person-qingzheng-cong img').count(), 0);
   assert.equal(await page.getByText(/\binterns?\b/i).count(), 0);
   const cover = page.locator('.lp-unified > .lp-team-hero');
   await cover.getByRole('heading', { name: 'The research team.', exact: true }).waitFor();
